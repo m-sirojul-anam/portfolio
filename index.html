@@ -15,7 +15,11 @@
 
     <!-- Open Graph / social meta (translated through data-i18n-content) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="M Sirojul Anam — Fullstack Engineer" data-i18n-content="meta.title" />
+    <meta
+      property="og:title"
+      content="M Sirojul Anam — Fullstack Engineer"
+      data-i18n-content="meta.title"
+    />
     <meta
       property="og:description"
       content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL."
@@ -23,7 +27,11 @@
     />
     <meta property="og:image" content="assets/FOTO.png" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="M Sirojul Anam — Fullstack Engineer" data-i18n-content="meta.title" />
+    <meta
+      name="twitter:title"
+      content="M Sirojul Anam — Fullstack Engineer"
+      data-i18n-content="meta.title"
+    />
     <meta
       name="twitter:description"
       content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL."
@@ -46,20 +54,25 @@
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-      document.documentElement.classList.add('js');
+      document.documentElement.classList.add("js");
       if (window.tailwind) {
         tailwind.config = {
           theme: {
             extend: {
               colors: {
-                primary: '#00A9FF',
-                secondary: '#FFC94A',
-                accent: '#CBFFA9',
-                navy: '#0F172A',
-                offwhite: '#F8FAFC',
+                primary: "#00A9FF",
+                secondary: "#FFC94A",
+                accent: "#CBFFA9",
+                navy: "#0F172A",
+                offwhite: "#F8FAFC",
               },
               fontFamily: {
-                sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                sans: [
+                  '"Plus Jakarta Sans"',
+                  "ui-sans-serif",
+                  "system-ui",
+                  "sans-serif",
+                ],
               },
             },
           },
@@ -80,7 +93,9 @@
         if (!theme) {
           var prefersDark = false;
           try {
-            prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            prefersDark = window.matchMedia(
+              "(prefers-color-scheme: dark)",
+            ).matches;
           } catch (error) {
             prefersDark = false;
           }
@@ -108,10 +123,17 @@
     <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
     <!-- Inline icon sprite -->
-    <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="icon-sprite"
+      aria-hidden="true"
+      focusable="false"
+    >
       <defs>
         <symbol id="icon-puzzle" viewBox="0 0 24 24">
-          <path d="M5.5 5 H8.7 A2.8 2.8 0 1 1 14.3 5 H17.5 Q19 5 19 6.5 V9.2 A2.8 2.8 0 1 1 19 14.8 V17.5 Q19 19 17.5 19 H5.5 Q4 19 4 17.5 V14.8 A2.8 2.8 0 1 1 4 9.2 V6.5 Q4 5 5.5 5 Z" />
+          <path
+            d="M5.5 5 H8.7 A2.8 2.8 0 1 1 14.3 5 H17.5 Q19 5 19 6.5 V9.2 A2.8 2.8 0 1 1 19 14.8 V17.5 Q19 19 17.5 19 H5.5 Q4 19 4 17.5 V14.8 A2.8 2.8 0 1 1 4 9.2 V6.5 Q4 5 5.5 5 Z"
+          />
         </symbol>
         <symbol id="icon-menu" viewBox="0 0 24 24">
           <path d="M4 6h16M4 12h16M4 18h16" />
@@ -133,19 +155,27 @@
           <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
         </symbol>
         <symbol id="icon-phone" viewBox="0 0 24 24">
-          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+          />
         </symbol>
         <symbol id="icon-linkedin" viewBox="0 0 24 24">
-          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+          <path
+            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+          />
           <rect width="4" height="12" x="2" y="9" />
           <circle cx="4" cy="4" r="2" />
         </symbol>
         <symbol id="icon-map-pin" viewBox="0 0 24 24">
-          <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+          <path
+            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+          />
           <circle cx="12" cy="10" r="3" />
         </symbol>
         <symbol id="icon-external" viewBox="0 0 24 24">
-          <path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+          <path
+            d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+          />
         </symbol>
         <symbol id="icon-users" viewBox="0 0 24 24">
           <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
@@ -157,7 +187,9 @@
           <rect width="20" height="14" x="2" y="7" rx="2" />
         </symbol>
         <symbol id="icon-lightbulb" viewBox="0 0 24 24">
-          <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+          <path
+            d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+          />
           <path d="M9 18h6M10 22h4" />
         </symbol>
         <symbol id="icon-smile" viewBox="0 0 24 24">
@@ -181,30 +213,40 @@
           <path d="M3 12a9 3 0 0 0 18 0" />
         </symbol>
         <symbol id="icon-plug" viewBox="0 0 24 24">
-          <path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+          <path
+            d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"
+          />
         </symbol>
         <symbol id="icon-cloud" viewBox="0 0 24 24">
           <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
         </symbol>
         <symbol id="icon-wrench" viewBox="0 0 24 24">
-          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+          <path
+            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+          />
         </symbol>
         <symbol id="icon-search" viewBox="0 0 24 24">
           <circle cx="11" cy="11" r="8" />
           <path d="m21 21-4.3-4.3" />
         </symbol>
         <symbol id="icon-download" viewBox="0 0 24 24">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+          <path
+            d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"
+          />
         </symbol>
         <symbol id="icon-sun" viewBox="0 0 24 24">
           <circle cx="12" cy="12" r="4" />
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+          />
         </symbol>
         <symbol id="icon-moon" viewBox="0 0 24 24">
           <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
         </symbol>
         <symbol id="icon-sparkles" viewBox="0 0 24 24">
-          <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z" />
+          <path
+            d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"
+          />
           <path d="M5 3v4M3 5h4M19 17v4M17 19h4" />
         </symbol>
         <symbol id="icon-globe" viewBox="0 0 24 24">
@@ -212,7 +254,9 @@
           <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20" />
         </symbol>
         <symbol id="icon-graduation" viewBox="0 0 24 24">
-          <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+          <path
+            d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+          />
           <path d="M22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
         </symbol>
       </defs>
@@ -220,7 +264,9 @@
 
     <!-- ============ HEADER / NAVBAR ============ -->
     <header id="siteHeader" class="site-header">
-      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:h-[4.5rem] lg:px-8">
+      <div
+        class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:h-[4.5rem] lg:px-8"
+      >
         <a
           href="#home"
           class="group flex items-center gap-2.5 rounded-xl"
@@ -228,26 +274,49 @@
           data-i18n-aria-label="a11y.home"
         >
           <span class="logo-mark">
-            <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-puzzle"></use></svg>
+            <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#icon-puzzle"></use>
+            </svg>
           </span>
           <span class="flex flex-col leading-none">
             <span class="logo-name">Sirojul Anam</span>
-            <span class="logo-role" data-i18n="nav.role">Fullstack Engineer</span>
+            <span class="logo-role" data-i18n="nav.role"
+              >Fullstack Engineer</span
+            >
           </span>
         </a>
 
-        <nav class="hidden items-center gap-0.5 xl:flex" aria-label="Main navigation" data-i18n-aria-label="a11y.nav">
+        <nav
+          class="hidden items-center gap-0.5 xl:flex"
+          aria-label="Main navigation"
+          data-i18n-aria-label="a11y.nav"
+        >
           <a class="nav-link" href="#help" data-i18n="nav.help">How I Help</a>
-          <a class="nav-link" href="#services" data-i18n="nav.services">Services</a>
-          <a class="nav-link" href="#experience" data-i18n="nav.experience">Experience</a>
-          <a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a>
+          <a class="nav-link" href="#services" data-i18n="nav.services"
+            >Services</a
+          >
+          <a class="nav-link" href="#experience" data-i18n="nav.experience"
+            >Experience</a
+          >
+          <a class="nav-link" href="#projects" data-i18n="nav.projects"
+            >Projects</a
+          >
           <a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a>
-          <a class="nav-link" href="#process" data-i18n="nav.process">Process</a>
-          <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+          <a class="nav-link" href="#process" data-i18n="nav.process"
+            >Process</a
+          >
+          <a class="nav-link" href="#contact" data-i18n="nav.contact"
+            >Contact</a
+          >
         </nav>
 
         <div class="header-actions flex items-center gap-2">
-          <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria-label="a11y.langGroup">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Language"
+            data-i18n-aria-label="a11y.langGroup"
+          >
             <button
               type="button"
               class="lang-btn"
@@ -278,11 +347,28 @@
             aria-label="Switch to dark mode"
             data-i18n-aria-label="a11y.themeToDark"
           >
-            <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-moon"></use></svg>
-            <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sun"></use></svg>
+            <svg
+              class="icon theme-icon-moon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <use href="#icon-moon"></use>
+            </svg>
+            <svg
+              class="icon theme-icon-sun"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <use href="#icon-sun"></use>
+            </svg>
           </button>
 
-          <a href="#contact" class="btn btn-primary btn-sm hidden sm:inline-flex" data-i18n="nav.cta">Let's Talk</a>
+          <a
+            href="#contact"
+            class="btn btn-primary btn-sm hidden sm:inline-flex"
+            data-i18n="nav.cta"
+            >Let's Talk</a
+          >
 
           <button
             type="button"
@@ -293,24 +379,59 @@
             aria-label="Open menu"
             data-i18n-aria-label="a11y.openMenu"
           >
-            <svg class="icon menu-icon-open" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-menu"></use></svg>
-            <svg class="icon menu-icon-close" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-x"></use></svg>
+            <svg
+              class="icon menu-icon-open"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <use href="#icon-menu"></use>
+            </svg>
+            <svg
+              class="icon menu-icon-close"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <use href="#icon-x"></use>
+            </svg>
           </button>
         </div>
       </div>
 
       <div id="mobileMenu" class="mobile-menu xl:hidden" hidden>
-        <nav class="mx-auto max-w-7xl px-4 pb-5 pt-2 sm:px-6" aria-label="Main navigation" data-i18n-aria-label="a11y.nav">
+        <nav
+          class="mx-auto max-w-7xl px-4 pb-5 pt-2 sm:px-6"
+          aria-label="Main navigation"
+          data-i18n-aria-label="a11y.nav"
+        >
           <div class="flex flex-col gap-1">
-            <a class="mobile-link" href="#help" data-i18n="nav.help">How I Help</a>
-            <a class="mobile-link" href="#services" data-i18n="nav.services">Services</a>
-            <a class="mobile-link" href="#experience" data-i18n="nav.experience">Experience</a>
-            <a class="mobile-link" href="#projects" data-i18n="nav.projects">Projects</a>
-            <a class="mobile-link" href="#skills" data-i18n="nav.skills">Skills</a>
-            <a class="mobile-link" href="#process" data-i18n="nav.process">Process</a>
-            <a class="mobile-link" href="#contact" data-i18n="nav.contact">Contact</a>
+            <a class="mobile-link" href="#help" data-i18n="nav.help"
+              >How I Help</a
+            >
+            <a class="mobile-link" href="#services" data-i18n="nav.services"
+              >Services</a
+            >
+            <a class="mobile-link" href="#experience" data-i18n="nav.experience"
+              >Experience</a
+            >
+            <a class="mobile-link" href="#projects" data-i18n="nav.projects"
+              >Projects</a
+            >
+            <a class="mobile-link" href="#skills" data-i18n="nav.skills"
+              >Skills</a
+            >
+            <a class="mobile-link" href="#process" data-i18n="nav.process"
+              >Process</a
+            >
+            <a class="mobile-link" href="#contact" data-i18n="nav.contact"
+              >Contact</a
+            >
           </div>
-          <a href="#contact" class="btn btn-primary mt-4 w-full" data-i18n="nav.cta">Let's Talk</a>
+          <a
+            href="#contact"
+            class="btn btn-primary mt-4 w-full"
+            data-i18n="nav.cta"
+            >Let's Talk</a
+          >
           <a
             href="assets/MY_CV.pdf"
             download="M-Sirojul-Anam-CV.pdf"
@@ -319,7 +440,9 @@
             aria-label="Download M Sirojul Anam's CV (PDF)"
             data-i18n-aria-label="a11y.downloadCv"
           >
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-download"></use></svg>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#icon-download"></use>
+            </svg>
             <span data-i18n="cta.downloadCv">Download CV</span>
           </a>
         </nav>
@@ -332,8 +455,12 @@
         <div class="hero-bg" aria-hidden="true">
           <span class="hero-blob hero-blob--1"></span>
           <span class="hero-blob hero-blob--2"></span>
-          <svg class="hero-puzzle hero-puzzle--1" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-          <svg class="hero-puzzle hero-puzzle--2" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+          <svg class="hero-puzzle hero-puzzle--1" viewBox="0 0 24 24">
+            <use href="#icon-puzzle"></use>
+          </svg>
+          <svg class="hero-puzzle hero-puzzle--2" viewBox="0 0 24 24">
+            <use href="#icon-puzzle"></use>
+          </svg>
         </div>
 
         <div
@@ -342,29 +469,47 @@
           <div class="lg:col-span-7" data-reveal>
             <p class="hero-badge">
               <span class="hero-badge__icon" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
-              <span data-i18n="hero.badge">Fullstack Engineer · 4+ years of experience</span>
+              <span data-i18n="hero.badge"
+                >Fullstack Engineer · 4+ years of experience</span
+              >
             </p>
 
             <h1 id="hero-title" class="hero-title">
-              <span data-i18n="hero.title1">I fit the pieces of</span><br class="hidden sm:block" />
-              <span class="hero-highlight" data-i18n="hero.title2">your product together.</span>
+              <span data-i18n="hero.title1">I fit the pieces of</span
+              ><br class="hidden sm:block" />
+              <span class="hero-highlight" data-i18n="hero.title2"
+                >your product together.</span
+              >
             </h1>
 
             <p class="hero-lead" data-i18n="hero.lead">
-              Hi, I'm Sirojul Anam — a Fullstack Engineer with 4+ years of experience turning requirements into
-              working web features. I build REST APIs, integrate third-party services, and collaborate closely with
-              frontend and mobile teams.
+              Hi, I'm Sirojul Anam — a Fullstack Engineer with 4+ years of
+              experience turning requirements into working web features. I build
+              REST APIs, integrate third-party services, and collaborate closely
+              with frontend and mobile teams.
             </p>
 
-            <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            <div
+              class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
+            >
               <a href="#contact" class="btn btn-primary">
                 <span data-i18n="hero.ctaTalk">Let's Talk</span>
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-arrow-right"></use>
+                </svg>
               </a>
               <a href="#projects" class="btn btn-secondary">
-                <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-puzzle"></use></svg>
+                <svg
+                  class="icon icon--fill"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <use href="#icon-puzzle"></use>
+                </svg>
                 <span data-i18n="hero.ctaWork">View My Work</span>
               </a>
               <a
@@ -375,22 +520,30 @@
                 aria-label="Download M Sirojul Anam's CV (PDF)"
                 data-i18n-aria-label="a11y.downloadCv"
               >
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-download"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-download"></use>
+                </svg>
                 <span data-i18n="cta.downloadCv">Download CV</span>
               </a>
             </div>
 
             <dl class="mt-9 grid max-w-lg grid-cols-3 gap-3 sm:gap-5">
               <div class="stat stat--blue">
-                <dt class="stat-label" data-i18n="hero.stat1Label">Years of experience</dt>
+                <dt class="stat-label" data-i18n="hero.stat1Label">
+                  Years of experience
+                </dt>
                 <dd class="stat-value">4+</dd>
               </div>
               <div class="stat stat--yellow">
-                <dt class="stat-label" data-i18n="hero.stat2Label">Fewer recurring production issues</dt>
+                <dt class="stat-label" data-i18n="hero.stat2Label">
+                  Fewer recurring production issues
+                </dt>
                 <dd class="stat-value">70%</dd>
               </div>
               <div class="stat stat--green">
-                <dt class="stat-label" data-i18n="hero.stat3Label">Production bugs fixed</dt>
+                <dt class="stat-label" data-i18n="hero.stat3Label">
+                  Production bugs fixed
+                </dt>
                 <dd class="stat-value">20+</dd>
               </div>
             </dl>
@@ -416,13 +569,27 @@
                     focusable="false"
                   ></svg>
                   <noscript>
-                    <img src="assets/FOTO.png" width="401" height="480" alt="M Sirojul Anam" class="puzzle-fallback" />
+                    <img
+                      src="assets/FOTO.png"
+                      width="401"
+                      height="480"
+                      alt="M Sirojul Anam"
+                      class="puzzle-fallback"
+                    />
                   </noscript>
                 </button>
               </div>
               <p class="puzzle-hint" role="status">
-                <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-puzzle"></use></svg>
-                <span id="puzzleHintText" data-i18n="hero.puzzleHint">Hover or tap the puzzle to snap the pieces into place</span>
+                <svg
+                  class="icon icon--fill"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <use href="#icon-puzzle"></use>
+                </svg>
+                <span id="puzzleHintText" data-i18n="hero.puzzleHint"
+                  >Hover or tap the puzzle to snap the pieces into place</span
+                >
               </p>
             </div>
             <img
@@ -439,89 +606,159 @@
 
       <!-- ============ HOW I HELP ============ -->
       <section id="help" class="section-surface" aria-labelledby="help-title">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="section-head" data-reveal>
-            <p class="eyebrow eyebrow--blue" data-i18n="help.eyebrow">Who I work with</p>
+            <p class="eyebrow eyebrow--blue" data-i18n="help.eyebrow">
+              Who I work with
+            </p>
             <h2 id="help-title" class="section-title">
               <span data-i18n="help.title1">Different pieces,</span>
-              <span class="highlight-accent" data-i18n="help.title2">one working product.</span>
+              <span class="highlight-accent" data-i18n="help.title2"
+                >one working product.</span
+              >
             </h2>
             <p class="section-sub" data-i18n="help.sub">
-              Whether you bring requirements, business goals, or everyday user needs, here's how I can help.
+              Whether you bring requirements, business goals, or everyday user
+              needs, here's how I can help.
             </p>
           </div>
 
           <div class="mt-12 grid gap-6 md:grid-cols-3">
             <article class="help-card help-card--blue" data-reveal>
               <span class="corner-piece" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-blue">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-briefcase"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-briefcase"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="help.card1.title">Product Owners</h3>
-              <p class="card-kicker" data-i18n="help.card1.tag">From requirements to working features</p>
+              <h3 class="card-title" data-i18n="help.card1.title">
+                Product Owners
+              </h3>
+              <p class="card-kicker" data-i18n="help.card1.tag">
+                From requirements to working features
+              </p>
               <p class="card-body" data-i18n="help.card1.body">
-                You have requirements and a roadmap. I turn them into working features, clarify edge cases early, and
-                keep API contracts aligned with your frontend and mobile teams.
+                You have requirements and a roadmap. I turn them into working
+                features, clarify edge cases early, and keep API contracts
+                aligned with your frontend and mobile teams.
               </p>
               <p class="card-point">
                 <span class="point-check" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <use href="#icon-check"></use>
+                  </svg>
                 </span>
-                <span data-i18n="help.card1.point">Clear requirements clarification, API design, and end-to-end delivery</span>
+                <span data-i18n="help.card1.point"
+                  >Clear requirements clarification, API design, and end-to-end
+                  delivery</span
+                >
               </p>
             </article>
 
-            <article class="help-card help-card--yellow" data-reveal style="--reveal-delay: 110ms">
+            <article
+              class="help-card help-card--yellow"
+              data-reveal
+              style="--reveal-delay: 110ms"
+            >
               <span class="corner-piece" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-yellow">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lightbulb"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-lightbulb"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="help.card2.title">Business Owners</h3>
-              <p class="card-kicker" data-i18n="help.card2.tag">Reliable software, clear way to start</p>
+              <h3 class="card-title" data-i18n="help.card2.title">
+                Business Owners
+              </h3>
+              <p class="card-kicker" data-i18n="help.card2.tag">
+                Reliable software, clear way to start
+              </p>
               <p class="card-body" data-i18n="help.card2.body">
-                You want software that stays reliable as your business grows. I focus on maintainable delivery, systematic
-                bug triage, and a clear starting point for every new feature.
+                You want software that stays reliable as your business grows. I
+                focus on maintainable delivery, systematic bug triage, and a
+                clear starting point for every new feature.
               </p>
               <p class="card-point">
                 <span class="point-check" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <use href="#icon-check"></use>
+                  </svg>
                 </span>
-                <span data-i18n="help.card2.point">Fewer recurring production issues and steadier releases</span>
+                <span data-i18n="help.card2.point"
+                  >Fewer recurring production issues and steadier releases</span
+                >
               </p>
             </article>
 
-            <article class="help-card help-card--green" data-reveal style="--reveal-delay: 220ms">
+            <article
+              class="help-card help-card--green"
+              data-reveal
+              style="--reveal-delay: 220ms"
+            >
               <span class="corner-piece" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-green">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-smile"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-smile"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="help.card3.title">End-User Clients</h3>
-              <p class="card-kicker" data-i18n="help.card3.tag">Simple to use, easy to reach</p>
+              <h3 class="card-title" data-i18n="help.card3.title">
+                End-User Clients
+              </h3>
+              <p class="card-kicker" data-i18n="help.card3.tag">
+                Simple to use, easy to reach
+              </p>
               <p class="card-body" data-i18n="help.card3.body">
-                You want an app that simply works. I care about user-friendly interfaces, secure access, and clear
-                communication — and I'm easy to contact when you have questions.
+                You want an app that simply works. I care about user-friendly
+                interfaces, secure access, and clear communication — and I'm
+                easy to contact when you have questions.
               </p>
               <p class="card-point">
                 <span class="point-check" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <use href="#icon-check"></use>
+                  </svg>
                 </span>
-                <span data-i18n="help.card3.point">Jargon-free communication and straightforward contact</span>
+                <span data-i18n="help.card3.point"
+                  >Jargon-free communication and straightforward contact</span
+                >
               </p>
             </article>
           </div>
@@ -529,111 +766,194 @@
       </section>
 
       <!-- ============ SERVICES ============ -->
-      <section id="services" class="section-page" aria-labelledby="services-title">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section
+        id="services"
+        class="section-page"
+        aria-labelledby="services-title"
+      >
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="section-head" data-reveal>
-            <p class="eyebrow eyebrow--yellow" data-i18n="services.eyebrow">Services</p>
+            <p class="eyebrow eyebrow--yellow" data-i18n="services.eyebrow">
+              Services
+            </p>
             <h2 id="services-title" class="section-title">
               <span data-i18n="services.title1">What I build,</span>
-              <span class="highlight-accent" data-i18n="services.title2">piece by piece.</span>
+              <span class="highlight-accent" data-i18n="services.title2"
+                >piece by piece.</span
+              >
             </h2>
             <p class="section-sub" data-i18n="services.sub">
-              Practical development services based on the stack I work with every day.
+              Practical development services based on the stack I work with
+              every day.
             </p>
           </div>
 
           <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <article class="service-card service-card--blue" data-reveal>
               <span class="service-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-blue">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-server"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-server"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="services.card1.title">Backend &amp; REST API Development</h3>
+              <h3 class="card-title" data-i18n="services.card1.title">
+                Backend &amp; REST API Development
+              </h3>
               <p class="card-body" data-i18n="services.card1.body">
-                Designing and building REST APIs with NestJS, ExpressJS, Node.js, or Laravel — with clean data models
-                and contracts your frontend and mobile teams can rely on.
+                Designing and building REST APIs with NestJS, ExpressJS,
+                Node.js, or Laravel — with clean data models and contracts your
+                frontend and mobile teams can rely on.
               </p>
             </article>
 
-            <article class="service-card service-card--yellow" data-reveal style="--reveal-delay: 90ms">
+            <article
+              class="service-card service-card--yellow"
+              data-reveal
+              style="--reveal-delay: 90ms"
+            >
               <span class="service-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-yellow">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-layout"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-layout"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="services.card2.title">Frontend Development</h3>
+              <h3 class="card-title" data-i18n="services.card2.title">
+                Frontend Development
+              </h3>
               <p class="card-body" data-i18n="services.card2.body">
-                Building responsive web interfaces that connect smoothly to your APIs using Vue 3, Angular, TypeScript,
-                and Laravel Blade templates.
+                Building responsive web interfaces that connect smoothly to your
+                APIs using Vue 3, Angular, TypeScript, and Laravel Blade
+                templates.
               </p>
             </article>
 
-            <article class="service-card service-card--green" data-reveal style="--reveal-delay: 180ms">
+            <article
+              class="service-card service-card--green"
+              data-reveal
+              style="--reveal-delay: 180ms"
+            >
               <span class="service-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-green">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-database"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-database"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="services.card3.title">Database &amp; Data Modeling</h3>
+              <h3 class="card-title" data-i18n="services.card3.title">
+                Database &amp; Data Modeling
+              </h3>
               <p class="card-body" data-i18n="services.card3.body">
-                Working with PostgreSQL and MySQL — from queries and schemas to keeping API contracts and data models
-                in sync across web and mobile platforms.
+                Working with PostgreSQL and MySQL — from queries and schemas to
+                keeping API contracts and data models in sync across web and
+                mobile platforms.
               </p>
             </article>
 
             <article class="service-card service-card--yellow" data-reveal>
               <span class="service-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-yellow">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-plug"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-plug"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="services.card4.title">Third-Party &amp; Notification Integrations</h3>
+              <h3 class="card-title" data-i18n="services.card4.title">
+                Third-Party &amp; Notification Integrations
+              </h3>
               <p class="card-body" data-i18n="services.card4.body">
-                Connecting your product to the services it needs — including email and WhatsApp notification channels
-                via Express.js.
+                Connecting your product to the services it needs — including
+                email and WhatsApp notification channels via Express.js.
               </p>
             </article>
 
-            <article class="service-card service-card--blue" data-reveal style="--reveal-delay: 90ms">
+            <article
+              class="service-card service-card--blue"
+              data-reveal
+              style="--reveal-delay: 90ms"
+            >
               <span class="service-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-blue">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-cloud"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-cloud"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="services.card5.title">Deployment &amp; Maintenance</h3>
+              <h3 class="card-title" data-i18n="services.card5.title">
+                Deployment &amp; Maintenance
+              </h3>
               <p class="card-body" data-i18n="services.card5.body">
-                Deploying and maintaining apps on cloud and Linux servers — uptime, backups, and access control — while
-                expanding my skills with Docker.
+                Deploying and maintaining apps on cloud and Linux servers —
+                uptime, backups, and access control — while expanding my skills
+                with Docker.
               </p>
             </article>
 
-            <article class="service-card service-card--green" data-reveal style="--reveal-delay: 180ms">
+            <article
+              class="service-card service-card--green"
+              data-reveal
+              style="--reveal-delay: 180ms"
+            >
               <span class="service-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <span class="icon-tile tone-green">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-wrench"></use></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-wrench"></use>
+                </svg>
               </span>
-              <h3 class="card-title" data-i18n="services.card6.title">Bug Triage &amp; Stabilization</h3>
+              <h3 class="card-title" data-i18n="services.card6.title">
+                Bug Triage &amp; Stabilization
+              </h3>
               <p class="card-body" data-i18n="services.card6.body">
-                Finding and fixing cross-stack issues across API, database, and frontend layers, with systematic bug
-                triage and regression testing before releases.
+                Finding and fixing cross-stack issues across API, database, and
+                frontend layers, with systematic bug triage and regression
+                testing before releases.
               </p>
             </article>
           </div>
@@ -641,54 +961,91 @@
       </section>
 
       <!-- ============ EXPERIENCE ============ -->
-      <section id="experience" class="section-surface" aria-labelledby="experience-title">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section
+        id="experience"
+        class="section-surface"
+        aria-labelledby="experience-title"
+      >
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="section-head" data-reveal>
-            <p class="eyebrow eyebrow--green" data-i18n="experience.eyebrow">Experience</p>
+            <p class="eyebrow eyebrow--green" data-i18n="experience.eyebrow">
+              Experience
+            </p>
             <h2 id="experience-title" class="section-title">
               <span data-i18n="experience.title1">4+ years of building,</span>
-              <span class="highlight-accent" data-i18n="experience.title2">piece by piece.</span>
+              <span class="highlight-accent" data-i18n="experience.title2"
+                >piece by piece.</span
+              >
             </h2>
             <p class="section-sub" data-i18n="experience.sub">
-              From maintaining existing applications to owning end-to-end feature delivery.
+              From maintaining existing applications to owning end-to-end
+              feature delivery.
             </p>
           </div>
 
           <ol class="timeline mx-auto mt-12 max-w-4xl">
             <li class="timeline-item timeline-item--blue" data-reveal>
               <span class="timeline-node" aria-hidden="true">
-                <svg class="timeline-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="timeline-piece" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <article class="timeline-card">
-                <div class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
+                <div
+                  class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2"
+                >
                   <div class="min-w-0">
-                    <h3 class="timeline-role" data-i18n="exp1.role">Fullstack Developer (Laravel, VueJS)</h3>
-                    <p class="timeline-company" data-i18n="exp1.company">PT. Sosial Bisnis Indonesia</p>
+                    <h3 class="timeline-role" data-i18n="exp1.role">
+                      Fullstack Developer (Laravel, VueJS)
+                    </h3>
+                    <p class="timeline-company" data-i18n="exp1.company">
+                      PT. Sosial Bisnis Indonesia
+                    </p>
                   </div>
-                  <p class="date-pill" data-i18n="exp1.date">May 2026 – Present</p>
+                  <p class="date-pill" data-i18n="exp1.date">
+                    May 2026 – Present
+                  </p>
                 </div>
                 <ul class="exp-list">
                   <li data-i18n="exp1.b1">
-                    Building an ERP traceability system used across 4 operational sites, developing backend APIs in
-                    Laravel integrated with a VueJS frontend and a Kotlin mobile app.
+                    Building an ERP traceability system used across 4
+                    operational sites, developing backend APIs in Laravel
+                    integrated with a VueJS frontend and a Kotlin mobile app.
                   </li>
                   <li data-i18n="exp1.b2">
-                    Own feature delivery end-to-end: requirements clarification, API design, implementation, and bug
-                    triage.
+                    Own feature delivery end-to-end: requirements clarification,
+                    API design, implementation, and bug triage.
                   </li>
                   <li data-i18n="exp1.b3">
-                    Collaborate with mobile and frontend teams to keep API contracts and data models in sync across
-                    platforms.
+                    Collaborate with mobile and frontend teams to keep API
+                    contracts and data models in sync across platforms.
                   </li>
                 </ul>
                 <div class="mt-4 flex flex-wrap gap-2">
@@ -699,29 +1056,46 @@
               </article>
             </li>
 
-            <li class="timeline-item timeline-item--yellow" data-reveal style="--reveal-delay: 90ms">
+            <li
+              class="timeline-item timeline-item--yellow"
+              data-reveal
+              style="--reveal-delay: 90ms"
+            >
               <span class="timeline-node" aria-hidden="true">
-                <svg class="timeline-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="timeline-piece" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <article class="timeline-card">
-                <div class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
+                <div
+                  class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2"
+                >
                   <div class="min-w-0">
-                    <h3 class="timeline-role" data-i18n="exp2.role">Fullstack Engineer (NestJS, VueJS)</h3>
-                    <p class="timeline-company" data-i18n="exp2.company">Skandasoft Solutions – PT. Jati Piranti Solusindo</p>
+                    <h3 class="timeline-role" data-i18n="exp2.role">
+                      Fullstack Engineer (NestJS, VueJS)
+                    </h3>
+                    <p class="timeline-company" data-i18n="exp2.company">
+                      Skandasoft Solutions – PT. Jati Piranti Solusindo
+                    </p>
                   </div>
-                  <p class="date-pill" data-i18n="exp2.date">May 2025 – May 2026</p>
+                  <p class="date-pill" data-i18n="exp2.date">
+                    May 2025 – May 2026
+                  </p>
                 </div>
                 <ul class="exp-list">
                   <li data-i18n="exp2.b1">
-                    Developed the Human Capital Management System (HCMS) for PT. Pegadaian, including the employee
-                    exit-management module, using NestJS and PostgreSQL.
+                    Developed the Human Capital Management System (HCMS) for PT.
+                    Pegadaian, including the employee exit-management module,
+                    using NestJS and PostgreSQL.
                   </li>
                   <li data-i18n="exp2.b2">
-                    Reduced recurring production issues by 70% through systematic bug triage and regression testing
-                    before releases.
+                    Reduced recurring production issues by 70% through
+                    systematic bug triage and regression testing before
+                    releases.
                   </li>
                   <li data-i18n="exp2.b3">
-                    Partnered with the VueJS frontend team to define and stabilize API contracts across 10+ modules.
+                    Partnered with the VueJS frontend team to define and
+                    stabilize API contracts across 10+ modules.
                   </li>
                 </ul>
                 <div class="mt-4 flex flex-wrap gap-2">
@@ -732,32 +1106,48 @@
               </article>
             </li>
 
-            <li class="timeline-item timeline-item--green" data-reveal style="--reveal-delay: 90ms">
+            <li
+              class="timeline-item timeline-item--green"
+              data-reveal
+              style="--reveal-delay: 90ms"
+            >
               <span class="timeline-node" aria-hidden="true">
-                <svg class="timeline-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="timeline-piece" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <article class="timeline-card">
-                <div class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
+                <div
+                  class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2"
+                >
                   <div class="min-w-0">
-                    <h3 class="timeline-role" data-i18n="exp3.role">Fullstack Developer (Laravel, NodeJS)</h3>
+                    <h3 class="timeline-role" data-i18n="exp3.role">
+                      Fullstack Developer (Laravel, NodeJS)
+                    </h3>
                     <p class="timeline-company">
                       <span data-i18n="exp3.company">Talenta School</span>
-                      <span class="badge" data-i18n="experience.freelance">Freelance</span>
+                      <span class="badge" data-i18n="experience.freelance"
+                        >Freelance</span
+                      >
                     </p>
                   </div>
-                  <p class="date-pill" data-i18n="exp3.date">Aug 2024 – May 2025</p>
+                  <p class="date-pill" data-i18n="exp3.date">
+                    Aug 2024 – May 2025
+                  </p>
                 </div>
                 <ul class="exp-list">
                   <li data-i18n="exp3.b1">
-                    Designed and built SIMBoard, a school management and notification platform serving admins, teachers,
-                    and parents.
+                    Designed and built SIMBoard, a school management and
+                    notification platform serving admins, teachers, and parents.
                   </li>
                   <li data-i18n="exp3.b2">
-                    Integrated email and WhatsApp (via Express.js) notification channels, cutting manual communication
-                    effort for school staff.
+                    Integrated email and WhatsApp (via Express.js) notification
+                    channels, cutting manual communication effort for school
+                    staff.
                   </li>
                   <li data-i18n="exp3.b3">
-                    Deployed and maintained the system on a cloud server, handling uptime, backups, and access control.
+                    Deployed and maintained the system on a cloud server,
+                    handling uptime, backups, and access control.
                   </li>
                 </ul>
                 <div class="mt-4 flex flex-wrap gap-2">
@@ -769,29 +1159,45 @@
               </article>
             </li>
 
-            <li class="timeline-item timeline-item--blue" data-reveal style="--reveal-delay: 90ms">
+            <li
+              class="timeline-item timeline-item--blue"
+              data-reveal
+              style="--reveal-delay: 90ms"
+            >
               <span class="timeline-node" aria-hidden="true">
-                <svg class="timeline-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="timeline-piece" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <article class="timeline-card">
-                <div class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
+                <div
+                  class="flex flex-wrap items-start justify-between gap-x-4 gap-y-2"
+                >
                   <div class="min-w-0">
-                    <h3 class="timeline-role" data-i18n="exp4.role">Software Engineer (NestJS, Angular)</h3>
-                    <p class="timeline-company" data-i18n="exp4.company">PT. Enigma Cipta Humanika</p>
+                    <h3 class="timeline-role" data-i18n="exp4.role">
+                      Software Engineer (NestJS, Angular)
+                    </h3>
+                    <p class="timeline-company" data-i18n="exp4.company">
+                      PT. Enigma Cipta Humanika
+                    </p>
                   </div>
-                  <p class="date-pill" data-i18n="exp4.date">Jul 2022 – Mar 2025</p>
+                  <p class="date-pill" data-i18n="exp4.date">
+                    Jul 2022 – Mar 2025
+                  </p>
                 </div>
                 <ul class="exp-list">
                   <li data-i18n="exp4.b1">
-                    Maintained and extended web applications built with NestJS and Angular, fixing 20+ production bugs
-                    over the role's duration.
+                    Maintained and extended web applications built with NestJS
+                    and Angular, fixing 20+ production bugs over the role's
+                    duration.
                   </li>
                   <li data-i18n="exp4.b2">
-                    Diagnosed and resolved cross-stack technical issues spanning API, database, and frontend layers.
+                    Diagnosed and resolved cross-stack technical issues spanning
+                    API, database, and frontend layers.
                   </li>
                   <li data-i18n="exp4.b3">
-                    Worked closely with frontend and backend teams to integrate new features without disrupting existing
-                    workflows.
+                    Worked closely with frontend and backend teams to integrate
+                    new features without disrupting existing workflows.
                   </li>
                 </ul>
                 <div class="mt-4 flex flex-wrap gap-2">
@@ -805,38 +1211,70 @@
       </section>
 
       <!-- ============ PROJECTS ============ -->
-      <section id="projects" class="section-page" aria-labelledby="projects-title">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section
+        id="projects"
+        class="section-page"
+        aria-labelledby="projects-title"
+      >
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="section-head" data-reveal>
-            <p class="eyebrow eyebrow--blue" data-i18n="projects.eyebrow">Projects</p>
+            <p class="eyebrow eyebrow--blue" data-i18n="projects.eyebrow">
+              Projects
+            </p>
             <h2 id="projects-title" class="section-title">
               <span data-i18n="projects.title1">Real problems,</span>
-              <span class="highlight-accent" data-i18n="projects.title2">working solutions.</span>
+              <span class="highlight-accent" data-i18n="projects.title2"
+                >working solutions.</span
+              >
             </h2>
             <p class="section-sub" data-i18n="projects.sub">
-              A closer look at four projects from my CV — the problem, my role, the solution, and the result.
+              A closer look at four projects from my CV — the problem, my role,
+              the solution, and the result.
             </p>
           </div>
 
           <div class="mt-12 grid gap-6 lg:grid-cols-2">
             <article class="project-card project-card--blue" data-reveal>
               <span class="project-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <div class="flex items-start justify-between gap-4">
                 <div class="min-w-0">
-                  <p class="project-type" data-i18n="projects.p1.type">Team Project</p>
-                  <h3 class="project-title" data-i18n="projects.p1.title">Backoffice Portal Enigma Camp</h3>
+                  <p class="project-type" data-i18n="projects.p1.type">
+                    Team Project
+                  </p>
+                  <h3 class="project-title" data-i18n="projects.p1.title">
+                    Backoffice Portal Enigma Camp
+                  </h3>
                 </div>
                 <span class="project-num" aria-hidden="true">01</span>
               </div>
@@ -849,54 +1287,76 @@
               <dl class="project-detail">
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-search"></use>
+                    </svg>
                     <span data-i18n="projects.problem">Problem</span>
                   </dt>
                   <dd data-i18n="projects.p1.problem">
-                    The registration process for prospective candidates needed to be improved.
+                    The registration process for prospective candidates needed
+                    to be improved.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-users"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-users"></use>
+                    </svg>
                     <span data-i18n="projects.role">My Role</span>
                   </dt>
                   <dd data-i18n="projects.p1.role">
-                    Backend contributor in a team: worked on backend APIs with NestJS and MySQL, collaborated with the
-                    Angular frontend team, and joined code reviews, bug fixing, and feature testing.
+                    Backend contributor in a team: worked on backend APIs with
+                    NestJS and MySQL, collaborated with the Angular frontend
+                    team, and joined code reviews, bug fixing, and feature
+                    testing.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lightbulb"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-lightbulb"></use>
+                    </svg>
                     <span data-i18n="projects.solution">Solution</span>
                   </dt>
                   <dd data-i18n="projects.p1.solution">
-                    Backend APIs built with NestJS and MySQL to improve the EnigmaCamp Portal registration process,
-                    connected to an Angular frontend.
+                    Backend APIs built with NestJS and MySQL to improve the
+                    EnigmaCamp Portal registration process, connected to an
+                    Angular frontend.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-sparkles"></use>
+                    </svg>
                     <span data-i18n="projects.result">Result</span>
                   </dt>
                   <dd data-i18n="projects.p1.result">
-                    Code reviewed, bugs fixed, and features tested for production release. [PLACEHOLDER: measurable
-                    outcome]
+                    Code reviewed, bugs fixed, and features tested for
+                    production release. [PLACEHOLDER: measurable outcome]
                   </dd>
                 </div>
               </dl>
             </article>
 
-            <article class="project-card project-card--yellow" data-reveal style="--reveal-delay: 110ms">
+            <article
+              class="project-card project-card--yellow"
+              data-reveal
+              style="--reveal-delay: 110ms"
+            >
               <span class="project-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <div class="flex items-start justify-between gap-4">
                 <div class="min-w-0">
-                  <p class="project-type" data-i18n="projects.p2.type">Freelance Project</p>
-                  <h3 class="project-title" data-i18n="projects.p2.title">SIMBoard Management System</h3>
+                  <p class="project-type" data-i18n="projects.p2.type">
+                    Freelance Project
+                  </p>
+                  <h3 class="project-title" data-i18n="projects.p2.title">
+                    SIMBoard Management System
+                  </h3>
                 </div>
                 <span class="project-num" aria-hidden="true">02</span>
               </div>
@@ -908,42 +1368,56 @@
               <dl class="project-detail">
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-search"></use>
+                    </svg>
                     <span data-i18n="projects.problem">Problem</span>
                   </dt>
                   <dd data-i18n="projects.p2.problem">
-                    School admins, teachers, and parents needed a connected management and notification system that
-                    reduced manual communication effort.
+                    School admins, teachers, and parents needed a connected
+                    management and notification system that reduced manual
+                    communication effort.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-users"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-users"></use>
+                    </svg>
                     <span data-i18n="projects.role">My Role</span>
                   </dt>
                   <dd data-i18n="projects.p2.role">
-                    Freelance fullstack developer: designed and built the web app with Laravel (Blade) and MySQL,
-                    integrated notification channels, and handled deployment and maintenance.
+                    Freelance fullstack developer: designed and built the web
+                    app with Laravel (Blade) and MySQL, integrated notification
+                    channels, and handled deployment and maintenance.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lightbulb"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-lightbulb"></use>
+                    </svg>
                     <span data-i18n="projects.solution">Solution</span>
                   </dt>
                   <dd data-i18n="projects.p2.solution">
-                    A school management and notification system with role-based notification delivery, user management,
-                    notification logs, Laravel's built-in authentication, and WhatsApp account management via Express.js.
+                    A school management and notification system with role-based
+                    notification delivery, user management, notification logs,
+                    Laravel's built-in authentication, and WhatsApp account
+                    management via Express.js.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-sparkles"></use>
+                    </svg>
                     <span data-i18n="projects.result">Result</span>
                   </dt>
                   <dd data-i18n="projects.p2.result">
-                    Email and WhatsApp notifications reduced manual communication effort for school staff; the system
-                    runs on a cloud server with uptime, backups, and access control managed.
+                    Email and WhatsApp notifications reduced manual
+                    communication effort for school staff; the system runs on a
+                    cloud server with uptime, backups, and access control
+                    managed.
                   </dd>
                 </div>
               </dl>
@@ -951,12 +1425,18 @@
 
             <article class="project-card project-card--green" data-reveal>
               <span class="project-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <div class="flex items-start justify-between gap-4">
                 <div class="min-w-0">
-                  <p class="project-type" data-i18n="projects.p3.type">Team Project</p>
-                  <h3 class="project-title" data-i18n="projects.p3.title">Human Capital Management System Pegadaian</h3>
+                  <p class="project-type" data-i18n="projects.p3.type">
+                    Team Project
+                  </p>
+                  <h3 class="project-title" data-i18n="projects.p3.title">
+                    Human Capital Management System Pegadaian
+                  </h3>
                 </div>
                 <span class="project-num" aria-hidden="true">03</span>
               </div>
@@ -969,55 +1449,76 @@
               <dl class="project-detail">
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-search"></use>
+                    </svg>
                     <span data-i18n="projects.problem">Problem</span>
                   </dt>
                   <dd data-i18n="projects.p3.problem">
-                    PT. Pegadaian's HCMS needed modules for human capital operations, including employee exit
-                    management.
+                    PT. Pegadaian's HCMS needed modules for human capital
+                    operations, including employee exit management.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-users"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-users"></use>
+                    </svg>
                     <span data-i18n="projects.role">My Role</span>
                   </dt>
                   <dd data-i18n="projects.p3.role">
-                    Backend contributor in a team: developed APIs with NestJS and PostgreSQL, partnered with the VueJS
-                    frontend team, and handled bug fixing and feature testing.
+                    Backend contributor in a team: developed APIs with NestJS
+                    and PostgreSQL, partnered with the VueJS frontend team, and
+                    handled bug fixing and feature testing.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lightbulb"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-lightbulb"></use>
+                    </svg>
                     <span data-i18n="projects.solution">Solution</span>
                   </dt>
                   <dd data-i18n="projects.p3.solution">
-                    HCMS modules including employee exit management, backed by NestJS and PostgreSQL APIs, with API
-                    contracts defined and stabilized across 10+ modules.
+                    HCMS modules including employee exit management, backed by
+                    NestJS and PostgreSQL APIs, with API contracts defined and
+                    stabilized across 10+ modules.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-sparkles"></use>
+                    </svg>
                     <span data-i18n="projects.result">Result</span>
                   </dt>
                   <dd data-i18n="projects.p3.result">
-                    Reduced recurring production issues by 70% through systematic bug triage and regression testing
-                    before releases.
+                    Reduced recurring production issues by 70% through
+                    systematic bug triage and regression testing before
+                    releases.
                   </dd>
                 </div>
               </dl>
             </article>
 
-            <article class="project-card project-card--blue" data-reveal style="--reveal-delay: 110ms">
+            <article
+              class="project-card project-card--blue"
+              data-reveal
+              style="--reveal-delay: 110ms"
+            >
               <span class="project-watermark" aria-hidden="true">
-                <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                <svg class="icon icon--fill" viewBox="0 0 24 24">
+                  <use href="#icon-puzzle"></use>
+                </svg>
               </span>
               <div class="flex items-start justify-between gap-4">
                 <div class="min-w-0">
-                  <p class="project-type" data-i18n="projects.p4.type">Team Project</p>
-                  <h3 class="project-title" data-i18n="projects.p4.title">ERP Application for Traceability System</h3>
+                  <p class="project-type" data-i18n="projects.p4.type">
+                    Team Project
+                  </p>
+                  <h3 class="project-title" data-i18n="projects.p4.title">
+                    ERP Application for Traceability System
+                  </h3>
                 </div>
                 <span class="project-num" aria-hidden="true">04</span>
               </div>
@@ -1031,42 +1532,54 @@
               <dl class="project-detail">
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-search"></use>
+                    </svg>
                     <span data-i18n="projects.problem">Problem</span>
                   </dt>
                   <dd data-i18n="projects.p4.problem">
-                    Traceability operations across 4 sites needed consistent data shared between a web frontend and a
-                    Kotlin mobile app.
+                    Traceability operations across 4 sites needed consistent
+                    data shared between a web frontend and a Kotlin mobile app.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-users"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-users"></use>
+                    </svg>
                     <span data-i18n="projects.role">My Role</span>
                   </dt>
                   <dd data-i18n="projects.p4.role">
-                    Backend contributor in a team: built APIs with Laravel and MySQL, collaborated with the VueJS
-                    frontend and Kotlin mobile teams, and took part in bug fixing and feature testing.
+                    Backend contributor in a team: built APIs with Laravel and
+                    MySQL, collaborated with the VueJS frontend and Kotlin
+                    mobile teams, and took part in bug fixing and feature
+                    testing.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lightbulb"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-lightbulb"></use>
+                    </svg>
                     <span data-i18n="projects.solution">Solution</span>
                   </dt>
                   <dd data-i18n="projects.p4.solution">
-                    A Laravel and MySQL backend for an ERP traceability system, integrated with a VueJS frontend and a
-                    Kotlin mobile app, with API contracts and data models kept aligned across platforms.
+                    A Laravel and MySQL backend for an ERP traceability system,
+                    integrated with a VueJS frontend and a Kotlin mobile app,
+                    with API contracts and data models kept aligned across
+                    platforms.
                   </dd>
                 </div>
                 <div class="project-detail__row">
                   <dt>
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#icon-sparkles"></use>
+                    </svg>
                     <span data-i18n="projects.result">Result</span>
                   </dt>
                   <dd data-i18n="projects.p4.result">
-                    In use across 4 operational sites, with API contracts and data models synchronized across web and
-                    mobile platforms.
+                    In use across 4 operational sites, with API contracts and
+                    data models synchronized across web and mobile platforms.
                   </dd>
                 </div>
               </dl>
@@ -1076,26 +1589,52 @@
       </section>
 
       <!-- ============ SKILLS & TECH STACK ============ -->
-      <section id="skills" class="section-accent" aria-labelledby="skills-title">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section
+        id="skills"
+        class="section-accent"
+        aria-labelledby="skills-title"
+      >
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="section-head" data-reveal>
-            <p class="eyebrow eyebrow--yellow" data-i18n="skills.eyebrow">Skills &amp; Tech Stack</p>
+            <p class="eyebrow eyebrow--yellow" data-i18n="skills.eyebrow">
+              Skills &amp; Tech Stack
+            </p>
             <h2 id="skills-title" class="section-title">
               <span data-i18n="skills.title1">Tools I use to</span>
-              <span class="highlight-accent" data-i18n="skills.title2">make things work.</span>
+              <span class="highlight-accent" data-i18n="skills.title2"
+                >make things work.</span
+              >
             </h2>
             <p class="section-sub" data-i18n="skills.sub">
-              The technologies behind the work — grouped so you can quickly see where I fit in your team.
+              The technologies behind the work — grouped so you can quickly see
+              where I fit in your team.
             </p>
           </div>
 
@@ -1103,9 +1642,16 @@
             <article class="skill-card" data-reveal>
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-blue">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-server"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-server"></use>
+                  </svg>
                 </span>
-                <h3 class="card-title card-title--sm" data-i18n="skills.g1.title">Backend</h3>
+                <h3
+                  class="card-title card-title--sm"
+                  data-i18n="skills.g1.title"
+                >
+                  Backend
+                </h3>
               </div>
               <ul class="mt-5 flex flex-wrap gap-2">
                 <li class="chip chip--blue">NestJS</li>
@@ -1117,12 +1663,23 @@
               </ul>
             </article>
 
-            <article class="skill-card" data-reveal style="--reveal-delay: 80ms">
+            <article
+              class="skill-card"
+              data-reveal
+              style="--reveal-delay: 80ms"
+            >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-yellow">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-layout"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-layout"></use>
+                  </svg>
                 </span>
-                <h3 class="card-title card-title--sm" data-i18n="skills.g2.title">Frontend</h3>
+                <h3
+                  class="card-title card-title--sm"
+                  data-i18n="skills.g2.title"
+                >
+                  Frontend
+                </h3>
               </div>
               <ul class="mt-5 flex flex-wrap gap-2">
                 <li class="chip chip--yellow">Vue 3</li>
@@ -1132,12 +1689,23 @@
               </ul>
             </article>
 
-            <article class="skill-card" data-reveal style="--reveal-delay: 160ms">
+            <article
+              class="skill-card"
+              data-reveal
+              style="--reveal-delay: 160ms"
+            >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-green">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-database"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-database"></use>
+                  </svg>
                 </span>
-                <h3 class="card-title card-title--sm" data-i18n="skills.g3.title">Databases</h3>
+                <h3
+                  class="card-title card-title--sm"
+                  data-i18n="skills.g3.title"
+                >
+                  Databases
+                </h3>
               </div>
               <ul class="mt-5 flex flex-wrap gap-2">
                 <li class="chip chip--green">PostgreSQL</li>
@@ -1148,81 +1716,159 @@
             <article class="skill-card" data-reveal>
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-blue">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-cloud"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-cloud"></use>
+                  </svg>
                 </span>
-                <h3 class="card-title card-title--sm" data-i18n="skills.g4.title">Deployment &amp; Integrations</h3>
+                <h3
+                  class="card-title card-title--sm"
+                  data-i18n="skills.g4.title"
+                >
+                  Deployment &amp; Integrations
+                </h3>
               </div>
               <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="chip chip--blue" data-i18n="skills.g4.item1">Linux deployment</li>
-                <li class="chip chip--blue" data-i18n="skills.g4.item2">Third-party integrations</li>
-                <li class="chip chip--blue" data-i18n="skills.g4.item3">Email &amp; WhatsApp notifications</li>
+                <li class="chip chip--blue" data-i18n="skills.g4.item1">
+                  Linux deployment
+                </li>
+                <li class="chip chip--blue" data-i18n="skills.g4.item2">
+                  Third-party integrations
+                </li>
+                <li class="chip chip--blue" data-i18n="skills.g4.item3">
+                  Email &amp; WhatsApp notifications
+                </li>
               </ul>
             </article>
 
-            <article class="skill-card" data-reveal style="--reveal-delay: 80ms">
+            <article
+              class="skill-card"
+              data-reveal
+              style="--reveal-delay: 80ms"
+            >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-yellow">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-sparkles"></use>
+                  </svg>
                 </span>
-                <h3 class="card-title card-title--sm" data-i18n="skills.g5.title">Currently Learning</h3>
+                <h3
+                  class="card-title card-title--sm"
+                  data-i18n="skills.g5.title"
+                >
+                  Currently Learning
+                </h3>
               </div>
               <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="chip chip--dashed" data-i18n="skills.g5.item1">Golang — API services</li>
-                <li class="chip chip--dashed" data-i18n="skills.g5.item2">Flutter — mobile apps</li>
-                <li class="chip chip--dashed" data-i18n="skills.g5.item3">Docker</li>
+                <li class="chip chip--dashed" data-i18n="skills.g5.item1">
+                  Golang — API services
+                </li>
+                <li class="chip chip--dashed" data-i18n="skills.g5.item2">
+                  Flutter — mobile apps
+                </li>
+                <li class="chip chip--dashed" data-i18n="skills.g5.item3">
+                  Docker
+                </li>
               </ul>
             </article>
 
-            <article class="skill-card" data-reveal style="--reveal-delay: 160ms">
+            <article
+              class="skill-card"
+              data-reveal
+              style="--reveal-delay: 160ms"
+            >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-green">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-globe"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-globe"></use>
+                  </svg>
                 </span>
-                <h3 class="card-title card-title--sm" data-i18n="skills.langs.title">Languages</h3>
+                <h3
+                  class="card-title card-title--sm"
+                  data-i18n="skills.langs.title"
+                >
+                  Languages
+                </h3>
               </div>
               <ul class="mt-5 space-y-3">
                 <li class="lang-row">
-                  <span class="lang-name" data-i18n="skills.langs.idName">Indonesian</span>
-                  <span class="lang-level" data-i18n="skills.langs.idLevel">Fluent</span>
+                  <span class="lang-name" data-i18n="skills.langs.idName"
+                    >Indonesian</span
+                  >
+                  <span class="lang-level" data-i18n="skills.langs.idLevel"
+                    >Fluent</span
+                  >
                 </li>
                 <li class="lang-row">
-                  <span class="lang-name" data-i18n="skills.langs.enName">English</span>
-                  <span class="lang-level" data-i18n="skills.langs.enLevel">Professional Working Proficiency</span>
+                  <span class="lang-name" data-i18n="skills.langs.enName"
+                    >English</span
+                  >
+                  <span class="lang-level" data-i18n="skills.langs.enLevel"
+                    >Professional Working Proficiency</span
+                  >
                 </li>
               </ul>
             </article>
           </div>
 
           <p class="bootcamp-note" data-reveal>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-graduation"></use></svg>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#icon-graduation"></use>
+            </svg>
             <span data-i18n="skills.bootcamp">
-              Also trained in Java Spring Boot (back end) and React JS (front end) through the EnigmaCamp IT Bootcamp.
+              Also trained in Java Spring Boot (back end) and React JS (front
+              end) through the EnigmaCamp IT Bootcamp.
             </span>
           </p>
         </div>
       </section>
 
       <!-- ============ WORK PROCESS ============ -->
-      <section id="process" class="section-surface" aria-labelledby="process-title">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section
+        id="process"
+        class="section-surface"
+        aria-labelledby="process-title"
+      >
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="section-head" data-reveal>
-            <p class="eyebrow eyebrow--green" data-i18n="process.eyebrow">How We Work Together</p>
+            <p class="eyebrow eyebrow--green" data-i18n="process.eyebrow">
+              How We Work Together
+            </p>
             <h2 id="process-title" class="section-title">
               <span data-i18n="process.title1">A clear process,</span>
-              <span class="highlight-accent" data-i18n="process.title2">from start to finish.</span>
+              <span class="highlight-accent" data-i18n="process.title2"
+                >from start to finish.</span
+              >
             </h2>
             <p class="section-sub" data-i18n="process.sub">
-              Four connected steps that keep you informed and in control at every stage.
+              Four connected steps that keep you informed and in control at
+              every stage.
             </p>
           </div>
 
@@ -1230,60 +1876,111 @@
             <li class="process-card process-card--blue" data-reveal>
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
-                  <svg class="process-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                  <svg class="process-piece" viewBox="0 0 24 24">
+                    <use href="#icon-puzzle"></use>
+                  </svg>
                   <span class="process-num">1</span>
                 </span>
-                <span class="process-step" data-i18n="process.s1.step">Step 01</span>
+                <span class="process-step" data-i18n="process.s1.step"
+                  >Step 01</span
+                >
               </div>
-              <h3 class="card-title card-title--md" data-i18n="process.s1.title">Discover</h3>
+              <h3
+                class="card-title card-title--md"
+                data-i18n="process.s1.title"
+              >
+                Discover
+              </h3>
               <p class="card-body" data-i18n="process.s1.body">
-                We start with your requirements. I clarify the problem, users, constraints, and scope so we build the
-                right thing before writing code.
+                We start with your requirements. I clarify the problem, users,
+                constraints, and scope so we build the right thing before
+                writing code.
               </p>
             </li>
 
-            <li class="process-card process-card--yellow" data-reveal style="--reveal-delay: 90ms">
+            <li
+              class="process-card process-card--yellow"
+              data-reveal
+              style="--reveal-delay: 90ms"
+            >
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
-                  <svg class="process-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                  <svg class="process-piece" viewBox="0 0 24 24">
+                    <use href="#icon-puzzle"></use>
+                  </svg>
                   <span class="process-num">2</span>
                 </span>
-                <span class="process-step" data-i18n="process.s2.step">Step 02</span>
+                <span class="process-step" data-i18n="process.s2.step"
+                  >Step 02</span
+                >
               </div>
-              <h3 class="card-title card-title--md" data-i18n="process.s2.title">Design</h3>
+              <h3
+                class="card-title card-title--md"
+                data-i18n="process.s2.title"
+              >
+                Design
+              </h3>
               <p class="card-body" data-i18n="process.s2.body">
-                I map out data models, API contracts, and user flows with your frontend and mobile teams, so everyone
-                builds against the same blueprint.
+                I map out data models, API contracts, and user flows with your
+                frontend and mobile teams, so everyone builds against the same
+                blueprint.
               </p>
             </li>
 
-            <li class="process-card process-card--green" data-reveal style="--reveal-delay: 180ms">
+            <li
+              class="process-card process-card--green"
+              data-reveal
+              style="--reveal-delay: 180ms"
+            >
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
-                  <svg class="process-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                  <svg class="process-piece" viewBox="0 0 24 24">
+                    <use href="#icon-puzzle"></use>
+                  </svg>
                   <span class="process-num">3</span>
                 </span>
-                <span class="process-step" data-i18n="process.s3.step">Step 03</span>
+                <span class="process-step" data-i18n="process.s3.step"
+                  >Step 03</span
+                >
               </div>
-              <h3 class="card-title card-title--md" data-i18n="process.s3.title">Build</h3>
+              <h3
+                class="card-title card-title--md"
+                data-i18n="process.s3.title"
+              >
+                Build
+              </h3>
               <p class="card-body" data-i18n="process.s3.body">
-                I implement features end-to-end with maintainable code — backend, frontend, and integrations such as
-                email or WhatsApp notifications.
+                I implement features end-to-end with maintainable code —
+                backend, frontend, and integrations such as email or WhatsApp
+                notifications.
               </p>
             </li>
 
-            <li class="process-card process-card--blue" data-reveal style="--reveal-delay: 270ms">
+            <li
+              class="process-card process-card--blue"
+              data-reveal
+              style="--reveal-delay: 270ms"
+            >
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
-                  <svg class="process-piece" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+                  <svg class="process-piece" viewBox="0 0 24 24">
+                    <use href="#icon-puzzle"></use>
+                  </svg>
                   <span class="process-num">4</span>
                 </span>
-                <span class="process-step" data-i18n="process.s4.step">Step 04</span>
+                <span class="process-step" data-i18n="process.s4.step"
+                  >Step 04</span
+                >
               </div>
-              <h3 class="card-title card-title--md" data-i18n="process.s4.title">Deliver</h3>
+              <h3
+                class="card-title card-title--md"
+                data-i18n="process.s4.title"
+              >
+                Deliver
+              </h3>
               <p class="card-body" data-i18n="process.s4.body">
-                We test, review, and release together. After launch, I stay on for bug triage, regression testing, and
-                improvements.
+                We test, review, and release together. After launch, I stay on
+                for bug triage, regression testing, and improvements.
               </p>
             </li>
           </ol>
@@ -1291,35 +1988,78 @@
       </section>
 
       <!-- ============ CONTACT ============ -->
-      <section id="contact" class="contact-section" aria-labelledby="contact-title">
-        <svg class="contact-decor contact-decor--1" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-puzzle"></use></svg>
-        <svg class="contact-decor contact-decor--2" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-puzzle"></use></svg>
+      <section
+        id="contact"
+        class="contact-section"
+        aria-labelledby="contact-title"
+      >
+        <svg
+          class="contact-decor contact-decor--1"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+        >
+          <use href="#icon-puzzle"></use>
+        </svg>
+        <svg
+          class="contact-decor contact-decor--2"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+        >
+          <use href="#icon-puzzle"></use>
+        </svg>
 
-        <div class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div
+          class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
           <div class="section-divider section-divider--dark" aria-hidden="true">
             <span class="section-divider__line"></span>
             <span class="section-divider__pieces">
-              <svg class="section-divider__piece section-divider__piece--a" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--b" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
-              <svg class="section-divider__piece section-divider__piece--c" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
             </span>
             <span class="section-divider__line"></span>
           </div>
 
           <div class="grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div class="lg:col-span-6" data-reveal>
-              <p class="eyebrow eyebrow--yellow" data-i18n="contact.eyebrow">Contact</p>
+              <p class="eyebrow eyebrow--yellow" data-i18n="contact.eyebrow">
+                Contact
+              </p>
               <h2 id="contact-title" class="section-title section-title--light">
-                <span data-i18n="contact.title1">Let's build something</span><br class="hidden sm:block" />
-                <span class="text-secondary" data-i18n="contact.title2">that fits.</span>
+                <span data-i18n="contact.title1">Let's build something</span
+                ><br class="hidden sm:block" />
+                <span class="text-secondary" data-i18n="contact.title2"
+                  >that fits.</span
+                >
               </h2>
               <p class="section-sub section-sub--light" data-i18n="contact.sub">
-                Have a product idea, a feature backlog, or a problem that needs untangling? Tell me what you're working
-                on and let's see how I can help.
+                Have a product idea, a feature backlog, or a problem that needs
+                untangling? Tell me what you're working on and let's see how I
+                can help.
               </p>
-              <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+              <div
+                class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
+              >
                 <a href="mailto:ojulanam@gmail.com" class="btn btn-primary">
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-mail"></use>
+                  </svg>
                   <span data-i18n="contact.emailCta">Send an Email</span>
                 </a>
                 <a
@@ -1328,8 +2068,12 @@
                   rel="noopener noreferrer"
                   class="btn btn-ghost-light"
                 >
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
-                  <span data-i18n="contact.linkedinCta">Connect on LinkedIn</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-linkedin"></use>
+                  </svg>
+                  <span data-i18n="contact.linkedinCta"
+                    >Connect on LinkedIn</span
+                  >
                 </a>
                 <a
                   href="assets/MY_CV.pdf"
@@ -1339,13 +2083,19 @@
                   aria-label="Download M Sirojul Anam's CV (PDF)"
                   data-i18n-aria-label="a11y.downloadCv"
                 >
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-download"></use></svg>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#icon-download"></use>
+                  </svg>
                   <span data-i18n="cta.downloadCv">Download CV</span>
                 </a>
               </div>
             </div>
 
-            <div class="lg:col-span-6" data-reveal style="--reveal-delay: 120ms">
+            <div
+              class="lg:col-span-6"
+              data-reveal
+              style="--reveal-delay: 120ms"
+            >
               <ul class="flex flex-col gap-3">
                 <li>
                   <a
@@ -1355,30 +2105,50 @@
                     data-i18n-aria-label="contact.emailAria"
                   >
                     <span class="contact-icon tone-blue">
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#icon-mail"></use>
+                      </svg>
                     </span>
                     <span class="min-w-0">
-                      <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+                      <span class="contact-label" data-i18n="contact.emailLabel"
+                        >Email</span
+                      >
                       <span class="contact-value">ojulanam@gmail.com</span>
                     </span>
-                    <svg class="icon contact-ext" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                    <svg
+                      class="icon contact-ext"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <use href="#icon-arrow-right"></use>
+                    </svg>
                   </a>
                 </li>
                 <li>
                   <a
                     class="contact-card"
-                    href="tel:+6283824515757"
-                    aria-label="Call M Sirojul Anam at +62 838-2451-5757"
+                    href="#"
+                    aria-label="Call M Sirojul Anam"
                     data-i18n-aria-label="contact.phoneAria"
                   >
                     <span class="contact-icon tone-yellow">
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-phone"></use></svg>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#icon-phone"></use>
+                      </svg>
                     </span>
                     <span class="min-w-0">
-                      <span class="contact-label" data-i18n="contact.phoneLabel">Phone</span>
-                      <span class="contact-value">+62 838-2451-5757</span>
+                      <span class="contact-label" data-i18n="contact.phoneLabel"
+                        >Phone</span
+                      >
+                      <span class="contact-value">###</span>
                     </span>
-                    <svg class="icon contact-ext" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                    <svg
+                      class="icon contact-ext"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <use href="#icon-arrow-right"></use>
+                    </svg>
                   </a>
                 </li>
                 <li>
@@ -1391,23 +2161,47 @@
                     data-i18n-aria-label="contact.linkedinAria"
                   >
                     <span class="contact-icon tone-green">
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#icon-linkedin"></use>
+                      </svg>
                     </span>
                     <span class="min-w-0">
-                      <span class="contact-label" data-i18n="contact.linkedinLabel">LinkedIn</span>
-                      <span class="contact-value">linkedin.com/in/m-sirojul-anam</span>
+                      <span
+                        class="contact-label"
+                        data-i18n="contact.linkedinLabel"
+                        >LinkedIn</span
+                      >
+                      <span class="contact-value"
+                        >linkedin.com/in/m-sirojul-anam</span
+                      >
                     </span>
-                    <svg class="icon contact-ext" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-external"></use></svg>
+                    <svg
+                      class="icon contact-ext"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <use href="#icon-external"></use>
+                    </svg>
                   </a>
                 </li>
                 <li>
                   <div class="contact-card contact-card--static">
                     <span class="contact-icon tone-dark">
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-map-pin"></use></svg>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#icon-map-pin"></use>
+                      </svg>
                     </span>
                     <span class="min-w-0">
-                      <span class="contact-label" data-i18n="contact.locationLabel">Location</span>
-                      <span class="contact-value" data-i18n="contact.locationValue">Cirebon, West Java, Indonesia</span>
+                      <span
+                        class="contact-label"
+                        data-i18n="contact.locationLabel"
+                        >Location</span
+                      >
+                      <span
+                        class="contact-value"
+                        data-i18n="contact.locationValue"
+                        >Cirebon, West Java, Indonesia</span
+                      >
                     </span>
                   </div>
                 </li>
@@ -1425,22 +2219,32 @@
       >
         <div class="flex items-start gap-3">
           <span class="logo-mark logo-mark--footer" aria-hidden="true">
-            <svg class="icon icon--fill" viewBox="0 0 24 24"><use href="#icon-puzzle"></use></svg>
+            <svg class="icon icon--fill" viewBox="0 0 24 24">
+              <use href="#icon-puzzle"></use>
+            </svg>
           </span>
           <div>
             <p class="font-extrabold text-white">M Sirojul Anam</p>
-            <p class="mt-1 max-w-md text-xs leading-relaxed text-white/60 sm:text-sm" data-i18n="footer.tagline">
+            <p
+              class="mt-1 max-w-md text-xs leading-relaxed text-white/60 sm:text-sm"
+              data-i18n="footer.tagline"
+            >
               Fullstack Engineer — fitting the pieces of your product together.
             </p>
           </div>
         </div>
-        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between md:flex-col md:items-end lg:flex-row lg:items-center lg:gap-6">
+        <div
+          class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between md:flex-col md:items-end lg:flex-row lg:items-center lg:gap-6"
+        >
           <a href="#home" class="back-top">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#icon-arrow-up"></use>
+            </svg>
             <span data-i18n="footer.backTop">Back to top</span>
           </a>
           <p class="text-xs text-white/55">
-            © <span id="year">2026</span> M Sirojul Anam. <span data-i18n="footer.rights">All rights reserved.</span>
+            © <span id="year">2026</span> M Sirojul Anam.
+            <span data-i18n="footer.rights">All rights reserved.</span>
           </p>
         </div>
       </div>
