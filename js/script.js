@@ -28,6 +28,8 @@
       "a11y.openMenu": "Open menu",
       "a11y.closeMenu": "Close menu",
       "a11y.downloadCv": "Download M Sirojul Anam's CV (PDF)",
+      "a11y.themeToDark": "Switch to dark mode",
+      "a11y.themeToLight": "Switch to light mode",
       "cta.downloadCv": "Download CV",
 
       "nav.role": "Fullstack Engineer",
@@ -267,6 +269,8 @@
       "a11y.openMenu": "Buka menu",
       "a11y.closeMenu": "Tutup menu",
       "a11y.downloadCv": "Unduh CV M Sirojul Anam (PDF)",
+      "a11y.themeToDark": "Ganti ke mode gelap",
+      "a11y.themeToLight": "Ganti ke mode terang",
       "cta.downloadCv": "Unduh CV",
 
       "nav.role": "Fullstack Engineer",
@@ -608,6 +612,94 @@
   }
 
   /* ------------------------------------------------------------------------
+     Color theme (light / dark)
+     Priority: saved choice in localStorage → system preference → light.
+     The same detection runs in an inline script in <head> so the theme is
+     applied before first paint.
+     ------------------------------------------------------------------------ */
+
+  const THEME_STORAGE_KEY = "sirojul-portfolio-theme";
+  const THEME_COLORS = { light: "#00A9FF", dark: "#0B1220" };
+
+  let currentTheme = "light";
+
+  function readSavedTheme() {
+    try {
+      const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+      return saved === "dark" || saved === "light" ? saved : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveTheme(theme) {
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch (error) {
+      // Ignore: the theme still switches for this page view.
+    }
+  }
+
+  function systemPrefersDark() {
+    try {
+      return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function detectTheme() {
+    return readSavedTheme() || (systemPrefersDark() ? "dark" : "light");
+  }
+
+  function applyTheme(theme, options = {}) {
+    if (theme !== "dark" && theme !== "light") return;
+    currentTheme = theme;
+    const isDark = theme === "dark";
+
+    document.documentElement.classList.toggle("dark", isDark);
+    document.documentElement.dataset.theme = theme;
+
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) themeColor.setAttribute("content", isDark ? THEME_COLORS.dark : THEME_COLORS.light);
+
+    const toggle = document.getElementById("themeToggle");
+    if (toggle) {
+      const labelKey = isDark ? "a11y.themeToLight" : "a11y.themeToDark";
+      toggle.dataset.i18nAriaLabel = labelKey;
+      toggle.setAttribute("aria-label", t(labelKey));
+    }
+
+    if (options.persist) saveTheme(theme);
+  }
+
+  function initTheme() {
+    applyTheme(detectTheme());
+
+    const toggle = document.getElementById("themeToggle");
+    if (toggle) {
+      toggle.addEventListener("click", () => {
+        applyTheme(currentTheme === "dark" ? "light" : "dark", { persist: true });
+      });
+    }
+
+    let media = null;
+    try {
+      media = window.matchMedia("(prefers-color-scheme: dark)");
+    } catch (error) {
+      media = null;
+    }
+    if (media) {
+      const onChange = (event) => {
+        // Only follow system changes when the visitor has not picked a theme.
+        if (!readSavedTheme()) applyTheme(event.matches ? "dark" : "light");
+      };
+      if (typeof media.addEventListener === "function") media.addEventListener("change", onChange);
+      else if (typeof media.addListener === "function") media.addListener(onChange);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      Hero puzzle — SVG clipPath jigsaw pieces
      Grid 3×3. Locked pieces stay assembled; corner pieces 2 (top-right),
      6 (bottom-left) and 8 (bottom-right) are loose. The face sits in the
@@ -924,6 +1016,7 @@
   function init() {
     applyLanguage(detectLanguage());
     initLanguageSwitch();
+    initTheme();
     buildPuzzle();
     initPuzzle();
     initMobileMenu();
