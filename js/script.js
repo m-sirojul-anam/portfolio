@@ -53,9 +53,11 @@
       "hero.stat2Label": "Fewer recurring production issues",
       "hero.stat3Label": "Production bugs fixed",
       "hero.photoAlt": "Portrait of M Sirojul Anam, Fullstack Engineer",
-      "hero.puzzleAria": "Puzzle portrait of M Sirojul Anam. Activate to snap the loose pieces into place.",
+      "hero.puzzleAria":
+        "Puzzle portrait of M Sirojul Anam. Activate to snap the loose pieces into place.",
       "hero.puzzleAriaDone": "Puzzle complete — portrait of M Sirojul Anam.",
-      "hero.puzzleHint": "Hover or tap the puzzle to snap the pieces into place",
+      "hero.puzzleHint":
+        "Hover or tap the puzzle to snap the pieces into place",
       "hero.puzzleDone": "Pieces snapped — everything fits.",
 
       "help.eyebrow": "Who I work with",
@@ -67,22 +69,26 @@
       "help.card1.tag": "From requirements to working features",
       "help.card1.body":
         "You have requirements and a roadmap. I turn them into working features, clarify edge cases early, and keep API contracts aligned with your frontend and mobile teams.",
-      "help.card1.point": "Clear requirements clarification, API design, and end-to-end delivery",
+      "help.card1.point":
+        "Clear requirements clarification, API design, and end-to-end delivery",
       "help.card2.title": "Business Owners",
       "help.card2.tag": "Reliable software, clear way to start",
       "help.card2.body":
         "You want software that stays reliable as your business grows. I focus on maintainable delivery, systematic bug triage, and a clear starting point for every new feature.",
-      "help.card2.point": "Fewer recurring production issues and steadier releases",
+      "help.card2.point":
+        "Fewer recurring production issues and steadier releases",
       "help.card3.title": "End-User Clients",
       "help.card3.tag": "Simple to use, easy to reach",
       "help.card3.body":
         "You want an app that simply works. I care about user-friendly interfaces, secure access, and clear communication — and I'm easy to contact when you have questions.",
-      "help.card3.point": "Jargon-free communication and straightforward contact",
+      "help.card3.point":
+        "Jargon-free communication and straightforward contact",
 
       "services.eyebrow": "Services",
       "services.title1": "What I build,",
       "services.title2": "piece by piece.",
-      "services.sub": "Practical development services based on the stack I work with every day.",
+      "services.sub":
+        "Practical development services based on the stack I work with every day.",
       "services.card1.title": "Backend & REST API Development",
       "services.card1.body":
         "Designing and building REST APIs with NestJS, ExpressJS, Node.js, or Laravel — with clean data models and contracts your frontend and mobile teams can rely on.",
@@ -105,7 +111,8 @@
       "experience.eyebrow": "Experience",
       "experience.title1": "4+ years of building,",
       "experience.title2": "piece by piece.",
-      "experience.sub": "From maintaining existing applications to owning end-to-end feature delivery.",
+      "experience.sub":
+        "From maintaining existing applications to owning end-to-end feature delivery.",
       "experience.freelance": "Freelance",
       "exp1.role": "Fullstack Developer (Laravel, VueJS)",
       "exp1.company": "PT. Sosial Bisnis Indonesia",
@@ -123,7 +130,8 @@
         "Developed the Human Capital Management System (HCMS) for PT. Pegadaian, including the employee exit-management module, using NestJS and PostgreSQL.",
       "exp2.b2":
         "Reduced recurring production issues by 70% through systematic bug triage and regression testing before releases.",
-      "exp2.b3": "Partnered with the VueJS frontend team to define and stabilize API contracts across 10+ modules.",
+      "exp2.b3":
+        "Partnered with the VueJS frontend team to define and stabilize API contracts across 10+ modules.",
       "exp3.role": "Fullstack Developer (Laravel, NodeJS)",
       "exp3.company": "Talenta School",
       "exp3.date": "Aug 2024 – May 2025",
@@ -131,33 +139,37 @@
         "Designed and built SIMBoard, a school management and notification platform serving admins, teachers, and parents.",
       "exp3.b2":
         "Integrated email and WhatsApp (via Express.js) notification channels, cutting manual communication effort for school staff.",
-      "exp3.b3": "Deployed and maintained the system on a cloud server, handling uptime, backups, and access control.",
+      "exp3.b3":
+        "Deployed and maintained the system on a cloud server, handling uptime, backups, and access control.",
       "exp4.role": "Software Engineer (NestJS, Angular)",
       "exp4.company": "PT. Enigma Cipta Humanika",
       "exp4.date": "Jul 2022 – Mar 2025",
       "exp4.b1":
         "Maintained and extended web applications built with NestJS and Angular, fixing 20+ production bugs over the role's duration.",
-      "exp4.b2": "Diagnosed and resolved cross-stack technical issues spanning API, database, and frontend layers.",
+      "exp4.b2":
+        "Diagnosed and resolved cross-stack technical issues spanning API, database, and frontend layers.",
       "exp4.b3":
         "Worked closely with frontend and backend teams to integrate new features without disrupting existing workflows.",
 
       "projects.eyebrow": "Projects",
       "projects.title1": "Real problems,",
       "projects.title2": "working solutions.",
-      "projects.sub": "A closer look at four projects from my CV — the problem, my role, the solution, and the result.",
+      "projects.sub":
+        "A closer look at four projects from my CV — the problem, my role, the solution, and the result.",
       "projects.problem": "Problem",
       "projects.role": "My Role",
       "projects.solution": "Solution",
       "projects.result": "Result",
       "projects.p1.type": "Team Project",
       "projects.p1.title": "Backoffice Portal Enigma Camp",
-      "projects.p1.problem": "The registration process for prospective candidates needed to be improved.",
+      "projects.p1.problem":
+        "The registration process for prospective candidates needed to be improved.",
       "projects.p1.role":
         "Backend contributor in a team: worked on backend APIs with NestJS and MySQL, collaborated with the Angular frontend team, and joined code reviews, bug fixing, and feature testing.",
       "projects.p1.solution":
         "Backend APIs built with NestJS and MySQL to improve the EnigmaCamp Portal registration process, connected to an Angular frontend.",
       "projects.p1.result":
-        "Code reviewed, bugs fixed, and features tested for production release. [PLACEHOLDER: measurable outcome]",
+        "Code reviewed, bugs fixed, and features tested for production release.",
       "projects.p2.type": "Freelance Project",
       "projects.p2.title": "SIMBoard Management System",
       "projects.p2.problem":
@@ -216,7 +228,8 @@
       "process.eyebrow": "How We Work Together",
       "process.title1": "A clear process,",
       "process.title2": "from start to finish.",
-      "process.sub": "Four connected steps that keep you informed and in control at every stage.",
+      "process.sub":
+        "Four connected steps that keep you informed and in control at every stage.",
       "process.s1.step": "Step 01",
       "process.s1.title": "Discover",
       "process.s1.body":
@@ -248,9 +261,11 @@
       "contact.locationValue": "Cirebon, West Java, Indonesia",
       "contact.emailAria": "Send an email to M Sirojul Anam",
       "contact.phoneAria": "Call M Sirojul Anam at +62 838-2451-5757",
-      "contact.linkedinAria": "View M Sirojul Anam's LinkedIn profile (opens in a new tab)",
+      "contact.linkedinAria":
+        "View M Sirojul Anam's LinkedIn profile (opens in a new tab)",
 
-      "footer.tagline": "Fullstack Engineer — fitting the pieces of your product together.",
+      "footer.tagline":
+        "Fullstack Engineer — fitting the pieces of your product together.",
       "footer.backTop": "Back to top",
       "footer.rights": "All rights reserved.",
     },
@@ -294,9 +309,11 @@
       "hero.stat2Label": "Masalah produksi berulang berkurang",
       "hero.stat3Label": "Bug produksi diselesaikan",
       "hero.photoAlt": "Foto M Sirojul Anam, Fullstack Engineer",
-      "hero.puzzleAria": "Foto puzzle M Sirojul Anam. Tekan untuk menyatukan potongan yang terlepas.",
+      "hero.puzzleAria":
+        "Foto puzzle M Sirojul Anam. Tekan untuk menyatukan potongan yang terlepas.",
       "hero.puzzleAriaDone": "Puzzle selesai — foto M Sirojul Anam.",
-      "hero.puzzleHint": "Arahkan kursor atau ketuk puzzle untuk menyatukan potongan",
+      "hero.puzzleHint":
+        "Arahkan kursor atau ketuk puzzle untuk menyatukan potongan",
       "hero.puzzleDone": "Semua potongan sudah terpasang dengan pas.",
 
       "help.eyebrow": "Untuk Siapa Saya Bekerja",
@@ -308,22 +325,26 @@
       "help.card1.tag": "Dari kebutuhan menjadi fitur yang berjalan",
       "help.card1.body":
         "Anda punya kebutuhan dan roadmap. Saya mengubahnya menjadi fitur yang berjalan, mengklarifikasi detail teknis sejak awal, dan menjaga kontrak API tetap selaras dengan tim frontend maupun mobile Anda.",
-      "help.card1.point": "Klarifikasi kebutuhan yang jelas, desain API, dan pengiriman end-to-end",
+      "help.card1.point":
+        "Klarifikasi kebutuhan yang jelas, desain API, dan pengiriman end-to-end",
       "help.card2.title": "Pemilik Bisnis",
       "help.card2.tag": "Perangkat lunak andal, langkah awal yang jelas",
       "help.card2.body":
         "Anda ingin perangkat lunak yang tetap andal seiring pertumbuhan bisnis. Saya fokus pada pengiriman yang mudah dipelihara, triage bug yang sistematis, dan titik awal yang jelas untuk setiap fitur baru.",
-      "help.card2.point": "Masalah produksi berulang lebih sedikit dan rilis lebih stabil",
+      "help.card2.point":
+        "Masalah produksi berulang lebih sedikit dan rilis lebih stabil",
       "help.card3.title": "Pengguna Akhir",
       "help.card3.tag": "Mudah dipakai, mudah dihubungi",
       "help.card3.body":
         "Anda ingin aplikasi yang benar-benar mudah dipakai. Saya peduli pada antarmuka yang ramah pengguna, akses yang aman, dan komunikasi yang jelas — serta mudah dihubungi saat Anda punya pertanyaan.",
-      "help.card3.point": "Komunikasi tanpa istilah rumit dan kontak yang langsung",
+      "help.card3.point":
+        "Komunikasi tanpa istilah rumit dan kontak yang langsung",
 
       "services.eyebrow": "Layanan",
       "services.title1": "Yang saya bangun,",
       "services.title2": "potongan demi potongan.",
-      "services.sub": "Layanan pengembangan praktis berdasarkan teknologi yang saya gunakan sehari-hari.",
+      "services.sub":
+        "Layanan pengembangan praktis berdasarkan teknologi yang saya gunakan sehari-hari.",
       "services.card1.title": "Pengembangan Backend & REST API",
       "services.card1.body":
         "Merancang dan membangun REST API dengan NestJS, ExpressJS, Node.js, atau Laravel — lengkap dengan model data dan kontrak API yang bisa diandalkan tim frontend dan mobile Anda.",
@@ -389,20 +410,22 @@
       "projects.eyebrow": "Proyek",
       "projects.title1": "Masalah nyata,",
       "projects.title2": "solusi yang bekerja.",
-      "projects.sub": "Tampilan lebih dekat dari empat proyek di CV saya — masalahnya, peran saya, solusinya, dan hasilnya.",
+      "projects.sub":
+        "Tampilan lebih dekat dari empat proyek di CV saya — masalahnya, peran saya, solusinya, dan hasilnya.",
       "projects.problem": "Masalah",
       "projects.role": "Peran Saya",
       "projects.solution": "Solusi",
       "projects.result": "Hasil",
       "projects.p1.type": "Proyek Tim",
       "projects.p1.title": "Backoffice Portal Enigma Camp",
-      "projects.p1.problem": "Proses pendaftaran calon peserta perlu ditingkatkan.",
+      "projects.p1.problem":
+        "Proses pendaftaran calon peserta perlu ditingkatkan.",
       "projects.p1.role":
         "Kontributor backend dalam tim: mengerjakan API backend dengan NestJS dan MySQL, berkolaborasi dengan tim frontend Angular, serta terlibat dalam code review, perbaikan bug, dan pengujian fitur.",
       "projects.p1.solution":
         "API backend dengan NestJS dan MySQL untuk meningkatkan proses pendaftaran Portal EnigmaCamp, terhubung dengan frontend Angular.",
       "projects.p1.result":
-        "Kode ditinjau, bug diperbaiki, dan fitur diuji untuk rilis produksi. [PLACEHOLDER: hasil terukur]",
+        "Kode ditinjau, bug diperbaiki, dan fitur diuji untuk rilis produksi.",
       "projects.p2.type": "Proyek Freelance",
       "projects.p2.title": "SIMBoard Management System",
       "projects.p2.problem":
@@ -461,7 +484,8 @@
       "process.eyebrow": "Cara Kita Bekerja Sama",
       "process.title1": "Proses yang jelas,",
       "process.title2": "dari awal sampai akhir.",
-      "process.sub": "Empat langkah yang saling terhubung agar Anda selalu mendapat informasi dan kendali di setiap tahap.",
+      "process.sub":
+        "Empat langkah yang saling terhubung agar Anda selalu mendapat informasi dan kendali di setiap tahap.",
       "process.s1.step": "Langkah 01",
       "process.s1.title": "Pahami",
       "process.s1.body":
@@ -493,9 +517,11 @@
       "contact.locationValue": "Cirebon, Jawa Barat, Indonesia",
       "contact.emailAria": "Kirim email ke M Sirojul Anam",
       "contact.phoneAria": "Telepon M Sirojul Anam di +62 838-2451-5757",
-      "contact.linkedinAria": "Lihat profil LinkedIn M Sirojul Anam (terbuka di tab baru)",
+      "contact.linkedinAria":
+        "Lihat profil LinkedIn M Sirojul Anam (terbuka di tab baru)",
 
-      "footer.tagline": "Fullstack Engineer — merangkai setiap bagian produk Anda hingga utuh.",
+      "footer.tagline":
+        "Fullstack Engineer — merangkai setiap bagian produk Anda hingga utuh.",
       "footer.backTop": "Kembali ke atas",
       "footer.rights": "Seluruh hak cipta dilindungi.",
     },
@@ -512,14 +538,20 @@
 
   const STORAGE_KEY = "sirojul-portfolio-lang";
   const SUPPORTED_LANGS = ["id", "en"];
-  const INDONESIA_TIMEZONES = ["Asia/Jakarta", "Asia/Pontianak", "Asia/Makassar", "Asia/Jayapura"];
+  const INDONESIA_TIMEZONES = [
+    "Asia/Jakarta",
+    "Asia/Pontianak",
+    "Asia/Makassar",
+    "Asia/Jayapura",
+  ];
 
   let currentLang = "en";
 
   const t = (key) => {
     const dict = translations[currentLang] || translations.en;
     if (Object.prototype.hasOwnProperty.call(dict, key)) return dict[key];
-    if (Object.prototype.hasOwnProperty.call(translations.en, key)) return translations.en[key];
+    if (Object.prototype.hasOwnProperty.call(translations.en, key))
+      return translations.en[key];
     return "";
   };
 
@@ -661,7 +693,11 @@
     document.documentElement.dataset.theme = theme;
 
     const themeColor = document.querySelector('meta[name="theme-color"]');
-    if (themeColor) themeColor.setAttribute("content", isDark ? THEME_COLORS.dark : THEME_COLORS.light);
+    if (themeColor)
+      themeColor.setAttribute(
+        "content",
+        isDark ? THEME_COLORS.dark : THEME_COLORS.light,
+      );
 
     const toggle = document.getElementById("themeToggle");
     if (toggle) {
@@ -679,7 +715,9 @@
     const toggle = document.getElementById("themeToggle");
     if (toggle) {
       toggle.addEventListener("click", () => {
-        applyTheme(currentTheme === "dark" ? "light" : "dark", { persist: true });
+        applyTheme(currentTheme === "dark" ? "light" : "dark", {
+          persist: true,
+        });
       });
     }
 
@@ -694,8 +732,10 @@
         // Only follow system changes when the visitor has not picked a theme.
         if (!readSavedTheme()) applyTheme(event.matches ? "dark" : "light");
       };
-      if (typeof media.addEventListener === "function") media.addEventListener("change", onChange);
-      else if (typeof media.addListener === "function") media.addListener(onChange);
+      if (typeof media.addEventListener === "function")
+        media.addEventListener("change", onChange);
+      else if (typeof media.addListener === "function")
+        media.addListener(onChange);
     }
   }
 
@@ -764,15 +804,29 @@
       // top edge (left → right)
       [c * cw, r * ch, (c + 1) * cw, r * ch, r === 0 ? 0 : hTabs[r][c]],
       // right edge (top → bottom)
-      [(c + 1) * cw, r * ch, (c + 1) * cw, (r + 1) * ch, c + 1 === cols ? 0 : vTabs[r][c]],
+      [
+        (c + 1) * cw,
+        r * ch,
+        (c + 1) * cw,
+        (r + 1) * ch,
+        c + 1 === cols ? 0 : vTabs[r][c],
+      ],
       // bottom edge, reversed (right → left)
-      [(c + 1) * cw, (r + 1) * ch, c * cw, (r + 1) * ch, r + 1 === rows ? 0 : -hTabs[r + 1][c]],
+      [
+        (c + 1) * cw,
+        (r + 1) * ch,
+        c * cw,
+        (r + 1) * ch,
+        r + 1 === rows ? 0 : -hTabs[r + 1][c],
+      ],
       // left edge, reversed (bottom → top)
       [c * cw, (r + 1) * ch, c * cw, r * ch, c === 0 ? 0 : -vTabs[r][c - 1]],
     ];
 
     const parts = [`M ${round2(segments[0][0])} ${round2(segments[0][1])}`];
-    segments.forEach((seg) => parts.push(puzzleEdge(seg[0], seg[1], seg[2], seg[3], seg[4])));
+    segments.forEach((seg) =>
+      parts.push(puzzleEdge(seg[0], seg[1], seg[2], seg[3], seg[4])),
+    );
     parts.push("Z");
     return parts.join(" ");
   }
@@ -803,7 +857,10 @@
         defs.appendChild(clipPath);
 
         const piece = document.createElementNS(SVG_NS, "g");
-        piece.setAttribute("class", `piece piece--locked piece-${index}${isLoose ? " piece--loose" : ""}`);
+        piece.setAttribute(
+          "class",
+          `piece piece--locked piece-${index}${isLoose ? " piece--loose" : ""}`,
+        );
         piece.setAttribute("data-piece", String(index));
 
         const bob = document.createElementNS(SVG_NS, "g");
@@ -839,7 +896,9 @@
     const hintText = document.getElementById("puzzleHintText");
     if (!wrap || !button || !hintText) return;
 
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    );
 
     function snapPuzzle() {
       if (wrap.classList.contains("is-snapped")) return;
@@ -892,7 +951,10 @@
     function setMenu(open) {
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.dataset.i18nAriaLabel = open ? "a11y.closeMenu" : "a11y.openMenu";
-      toggle.setAttribute("aria-label", t(open ? "a11y.closeMenu" : "a11y.openMenu"));
+      toggle.setAttribute(
+        "aria-label",
+        t(open ? "a11y.closeMenu" : "a11y.openMenu"),
+      );
       menu.hidden = !open;
     }
 
@@ -934,11 +996,23 @@
     const header = document.getElementById("siteHeader");
     if (!header) return;
 
-    const sectionIds = ["help", "services", "experience", "projects", "skills", "process", "contact"];
+    const sectionIds = [
+      "help",
+      "services",
+      "experience",
+      "projects",
+      "skills",
+      "process",
+      "contact",
+    ];
     const sections = sectionIds
       .map((id) => document.getElementById(id))
       .filter((section) => Boolean(section));
-    const spyLinks = Array.from(document.querySelectorAll('.nav-link[href^="#"], .mobile-link[href^="#"]'));
+    const spyLinks = Array.from(
+      document.querySelectorAll(
+        '.nav-link[href^="#"], .mobile-link[href^="#"]',
+      ),
+    );
 
     function updateActiveNav() {
       const probe = window.scrollY + header.offsetHeight + 140;
@@ -947,11 +1021,15 @@
         if (section.offsetTop <= probe) currentId = section.id;
       });
 
-      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
-      if (atBottom && sections.length) currentId = sections[sections.length - 1].id;
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 4;
+      if (atBottom && sections.length)
+        currentId = sections[sections.length - 1].id;
 
       spyLinks.forEach((link) => {
-        const isActive = link.getAttribute("href") === `#${currentId}` && currentId !== "";
+        const isActive =
+          link.getAttribute("href") === `#${currentId}` && currentId !== "";
         link.classList.toggle("is-active", isActive);
         if (isActive) link.setAttribute("aria-current", "location");
         else link.removeAttribute("aria-current");
@@ -982,7 +1060,9 @@
     const elements = Array.from(document.querySelectorAll("[data-reveal]"));
     if (!elements.length) return;
 
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
 
     if (prefersReducedMotion || !("IntersectionObserver" in window)) {
       elements.forEach((el) => el.classList.add("is-visible"));
@@ -998,7 +1078,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
     );
 
     elements.forEach((el) => observer.observe(el));
