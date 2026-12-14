@@ -27,6 +27,8 @@
       "a11y.home": "M Sirojul Anam — back to top",
       "a11y.openMenu": "Open menu",
       "a11y.closeMenu": "Close menu",
+      "a11y.downloadCv": "Download M Sirojul Anam's CV (PDF)",
+      "cta.downloadCv": "Download CV",
 
       "nav.role": "Fullstack Engineer",
       "nav.help": "How I Help",
@@ -264,6 +266,8 @@
       "a11y.home": "M Sirojul Anam — kembali ke atas",
       "a11y.openMenu": "Buka menu",
       "a11y.closeMenu": "Tutup menu",
+      "a11y.downloadCv": "Unduh CV M Sirojul Anam (PDF)",
+      "cta.downloadCv": "Unduh CV",
 
       "nav.role": "Fullstack Engineer",
       "nav.help": "Cara Saya Membantu",
