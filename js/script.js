@@ -17,7 +17,7 @@
     en: {
       "meta.title": "M Sirojul Anam — Fullstack Engineer",
       "meta.description":
-        "Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL.",
+        "Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web apps, REST APIs, and integrations with NestJS, VueJS, Laravel, and PostgreSQL.",
 
       "a11y.skip": "Skip to content",
       "a11y.langGroup": "Language",
@@ -39,6 +39,7 @@
       "nav.projects": "Projects",
       "nav.skills": "Skills",
       "nav.process": "Process",
+      "nav.faq": "FAQ",
       "nav.contact": "Contact",
       "nav.cta": "Let's Talk",
 
@@ -247,6 +248,24 @@
       "process.s4.body":
         "We test, review, and release together. After launch, I stay on for bug triage, regression testing, and improvements.",
 
+      "faq.eyebrow": "FAQ",
+      "faq.title1": "Common questions,",
+      "faq.title2": "clear answers.",
+      "faq.sub":
+        "Quick answers about services, tech stack, process, and how to get in touch.",
+      "faq.q1": "What services do you offer?",
+      "faq.a1":
+        "Backend and REST API development, frontend development, database and data modeling, third-party and notification integrations, deployment and maintenance, and bug triage and stabilization.",
+      "faq.q2": "What technologies do you work with?",
+      "faq.a2":
+        "NestJS, ExpressJS, Node.js, Laravel, Vue 3, Angular, TypeScript, PostgreSQL, MySQL, and Linux. I am currently learning Golang, Flutter, and Docker.",
+      "faq.q3": "How do we start working together?",
+      "faq.a3":
+        "Email ojulanam@gmail.com or connect on LinkedIn. We start by clarifying your requirements, then design the data models and API contracts, build the features, and deliver together.",
+      "faq.q4": "Where are you based and how can I contact you?",
+      "faq.a4":
+        "I am based in Cirebon, West Java, Indonesia. You can reach me by email at ojulanam@gmail.com or on LinkedIn at linkedin.com/in/m-sirojul-anam.",
+
       "contact.eyebrow": "Contact",
       "contact.title1": "Let's build something",
       "contact.title2": "that fits.",
@@ -273,7 +292,7 @@
     id: {
       "meta.title": "M Sirojul Anam — Fullstack Engineer",
       "meta.description":
-        "Portofolio M Sirojul Anam, Fullstack Engineer dengan pengalaman 4+ tahun membangun aplikasi web, REST API, dan integrasi pihak ketiga menggunakan NestJS, VueJS, Laravel, dan PostgreSQL.",
+        "Portofolio M Sirojul Anam, Fullstack Engineer dengan pengalaman 4+ tahun membangun aplikasi web, REST API, dan integrasi dengan NestJS, VueJS, Laravel, dan PostgreSQL.",
 
       "a11y.skip": "Langsung ke konten",
       "a11y.langGroup": "Bahasa",
@@ -295,6 +314,7 @@
       "nav.projects": "Proyek",
       "nav.skills": "Keahlian",
       "nav.process": "Proses Kerja",
+      "nav.faq": "FAQ",
       "nav.contact": "Kontak",
       "nav.cta": "Mari Diskusi",
 
@@ -503,6 +523,24 @@
       "process.s4.body":
         "Kita menguji, meninjau, dan merilis bersama. Setelah peluncuran, saya tetap mendampingi untuk triage bug, uji regresi, dan penyempurnaan.",
 
+      "faq.eyebrow": "FAQ",
+      "faq.title1": "Pertanyaan umum,",
+      "faq.title2": "jawaban yang jelas.",
+      "faq.sub":
+        "Jawaban singkat seputar layanan, teknologi, proses kerja, dan cara menghubungi saya.",
+      "faq.q1": "Layanan apa yang Anda tawarkan?",
+      "faq.a1":
+        "Pengembangan backend dan REST API, pengembangan frontend, basis data dan pemodelan data, integrasi pihak ketiga dan notifikasi, deployment dan pemeliharaan, serta triage bug dan stabilisasi.",
+      "faq.q2": "Teknologi apa yang Anda gunakan?",
+      "faq.a2":
+        "NestJS, ExpressJS, Node.js, Laravel, Vue 3, Angular, TypeScript, PostgreSQL, MySQL, dan Linux. Saat ini saya sedang mempelajari Golang, Flutter, dan Docker.",
+      "faq.q3": "Bagaimana cara memulai kerja sama?",
+      "faq.a3":
+        "Kirim email ke ojulanam@gmail.com atau terhubung di LinkedIn. Kita mulai dengan mengklarifikasi kebutuhan Anda, lalu merancang model data dan kontrak API, membangun fitur, dan merilisnya bersama.",
+      "faq.q4": "Di mana Anda berdomisili dan bagaimana cara menghubungi Anda?",
+      "faq.a4":
+        "Saya berdomisili di Cirebon, Jawa Barat, Indonesia. Anda dapat menghubungi saya melalui email di ojulanam@gmail.com atau LinkedIn di linkedin.com/in/m-sirojul-anam.",
+
       "contact.eyebrow": "Kontak",
       "contact.title1": "Mari bangun sesuatu",
       "contact.title2": "yang pas.",
@@ -593,6 +631,34 @@
     return browserLanguage.startsWith("id") ? "id" : "en";
   }
 
+  const FAQ_KEYS = [
+    ["faq.q1", "faq.a1"],
+    ["faq.q2", "faq.a2"],
+    ["faq.q3", "faq.a3"],
+    ["faq.q4", "faq.a4"],
+  ];
+
+  // Keep the FAQPage JSON-LD in sync with the visible FAQ language.
+  function updateFaqStructuredData(lang) {
+    const el = document.getElementById("structured-data");
+    const dict = translations[lang];
+    if (!el || !dict) return;
+    try {
+      const data = JSON.parse(el.textContent);
+      const graph = Array.isArray(data["@graph"]) ? data["@graph"] : [data];
+      const faq = graph.find((node) => node["@type"] === "FAQPage");
+      if (!faq) return;
+      faq.mainEntity = FAQ_KEYS.map(([questionKey, answerKey]) => ({
+        "@type": "Question",
+        name: dict[questionKey],
+        acceptedAnswer: { "@type": "Answer", text: dict[answerKey] },
+      }));
+      el.textContent = JSON.stringify(data, null, 2);
+    } catch (error) {
+      /* Keep the static structured data if it cannot be updated. */
+    }
+  }
+
   function applyLanguage(lang, options = {}) {
     if (!SUPPORTED_LANGS.includes(lang)) return;
     currentLang = lang;
@@ -625,6 +691,8 @@
       btn.setAttribute("aria-pressed", isActive ? "true" : "false");
       btn.classList.toggle("is-active", isActive);
     });
+
+    updateFaqStructuredData(lang);
 
     if (options.persist) saveLanguage(lang);
   }
@@ -1003,6 +1071,7 @@
       "projects",
       "skills",
       "process",
+      "faq",
       "contact",
     ];
     const sections = sectionIds

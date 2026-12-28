@@ -3,18 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      Content Security Policy served as a meta tag (GitHub Pages cannot send
+      custom response headers). The edge should also send the same policy as a
+      header together with frame-ancestors — see docs/hardening.md.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <title>M Sirojul Anam — Fullstack Engineer</title>
     <meta
       name="description"
-      content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL."
+      content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web apps, REST APIs, and integrations with NestJS, VueJS, Laravel, and PostgreSQL."
       data-i18n-content="meta.description"
     />
     <meta name="author" content="M Sirojul Anam" />
     <meta name="theme-color" content="#00A9FF" />
     <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://sirojul.my.id/" />
+    <link
+      rel="alternate"
+      type="text/markdown"
+      href="index.md"
+      title="Markdown version"
+    />
 
     <!-- Open Graph / social meta (translated through data-i18n-content) -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sirojul.my.id/" />
     <meta
       property="og:title"
       content="M Sirojul Anam — Fullstack Engineer"
@@ -22,10 +41,10 @@
     />
     <meta
       property="og:description"
-      content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL."
+      content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web apps, REST APIs, and integrations with NestJS, VueJS, Laravel, and PostgreSQL."
       data-i18n-content="meta.description"
     />
-    <meta property="og:image" content="assets/FOTO.png" />
+    <meta property="og:image" content="https://sirojul.my.id/assets/FOTO.png" />
     <meta name="twitter:card" content="summary" />
     <meta
       name="twitter:title"
@@ -34,7 +53,7 @@
     />
     <meta
       name="twitter:description"
-      content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL."
+      content="Portfolio of M Sirojul Anam, Fullstack Engineer with 4+ years of experience building web apps, REST APIs, and integrations with NestJS, VueJS, Laravel, and PostgreSQL."
       data-i18n-content="meta.description"
     />
 
@@ -43,80 +62,128 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2300A9FF'/%3E%3Cpath fill='%230F172A' transform='translate(2.4 2.4) scale(0.8)' d='M5.5 5 H8.7 A2.8 2.8 0 1 1 14.3 5 H17.5 Q19 5 19 6.5 V9.2 A2.8 2.8 0 1 1 19 14.8 V17.5 Q19 19 17.5 19 H5.5 Q4 19 4 17.5 V14.8 A2.8 2.8 0 1 1 4 9.2 V6.5 Q4 5 5.5 5 Z'/%3E%3C/svg%3E"
     />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fonts (self-hosted; see css/fonts.css) -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="assets/fonts/plus-jakarta-sans-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
+    <link rel="stylesheet" href="css/fonts.css" />
 
-    <!-- Tailwind CSS via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      document.documentElement.classList.add("js");
-      if (window.tailwind) {
-        tailwind.config = {
-          theme: {
-            extend: {
-              colors: {
-                primary: "#00A9FF",
-                secondary: "#FFC94A",
-                accent: "#CBFFA9",
-                navy: "#0F172A",
-                offwhite: "#F8FAFC",
-              },
-              fontFamily: {
-                sans: [
-                  '"Plus Jakarta Sans"',
-                  "ui-sans-serif",
-                  "system-ui",
-                  "sans-serif",
-                ],
-              },
-            },
-          },
-        };
-      }
-    </script>
+    <!-- Tailwind CSS (precompiled to a static file; rebuild with `npm run build:css`) -->
+    <link rel="stylesheet" href="css/tailwind.css" />
 
     <!-- Apply the saved / system color theme before first paint to avoid a flash -->
-    <script>
-      (function () {
-        var theme = null;
-        try {
-          var saved = window.localStorage.getItem("sirojul-portfolio-theme");
-          if (saved === "dark" || saved === "light") theme = saved;
-        } catch (error) {
-          /* Storage can be blocked — fall back to the system preference. */
-        }
-        if (!theme) {
-          var prefersDark = false;
-          try {
-            prefersDark = window.matchMedia(
-              "(prefers-color-scheme: dark)",
-            ).matches;
-          } catch (error) {
-            prefersDark = false;
-          }
-          theme = prefersDark ? "dark" : "light";
-        }
-        if (theme === "dark") document.documentElement.classList.add("dark");
-        document.documentElement.dataset.theme = theme;
-      })();
-    </script>
+    <script src="js/theme-init.js"></script>
 
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
 
-    <noscript>
-      <style>
-        [data-reveal] {
-          opacity: 1 !important;
-          transform: none !important;
-        }
-      </style>
-    </noscript>
+    <!-- Structured data: Organization, Person, WebSite and FAQPage -->
+    <script type="application/ld+json" id="structured-data">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://sirojul.my.id/#organization",
+            "name": "M Sirojul Anam",
+            "alternateName": "M Sirojul Anam — Fullstack Engineer",
+            "url": "https://sirojul.my.id/",
+            "logo": "https://sirojul.my.id/assets/FOTO.png",
+            "image": "https://sirojul.my.id/assets/FOTO.png",
+            "description": "Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL.",
+            "email": "ojulanam@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Cirebon",
+              "addressRegion": "West Java",
+              "addressCountry": "ID"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/m-sirojul-anam",
+              "https://github.com/m-sirojul-anam"
+            ],
+            "founder": { "@id": "https://sirojul.my.id/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://sirojul.my.id/#person",
+            "name": "M Sirojul Anam",
+            "jobTitle": "Fullstack Engineer",
+            "url": "https://sirojul.my.id/",
+            "image": "https://sirojul.my.id/assets/FOTO.png",
+            "description": "Fullstack Engineer with 4+ years of experience building web applications, REST APIs, and third-party integrations with NestJS, VueJS, Laravel, and PostgreSQL.",
+            "email": "mailto:ojulanam@gmail.com",
+            "sameAs": [
+              "https://www.linkedin.com/in/m-sirojul-anam",
+              "https://github.com/m-sirojul-anam"
+            ],
+            "knowsAbout": [
+              "NestJS",
+              "ExpressJS",
+              "Node.js",
+              "Laravel",
+              "VueJS",
+              "Angular",
+              "TypeScript",
+              "PostgreSQL",
+              "MySQL",
+              "REST API development"
+            ],
+            "worksFor": { "@id": "https://sirojul.my.id/#organization" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://sirojul.my.id/#website",
+            "url": "https://sirojul.my.id/",
+            "name": "M Sirojul Anam — Fullstack Engineer",
+            "inLanguage": ["en", "id"],
+            "publisher": { "@id": "https://sirojul.my.id/#organization" }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://sirojul.my.id/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What services do you offer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Backend and REST API development, frontend development, database and data modeling, third-party and notification integrations, deployment and maintenance, and bug triage and stabilization."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What technologies do you work with?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "NestJS, ExpressJS, Node.js, Laravel, Vue 3, Angular, TypeScript, PostgreSQL, MySQL, and Linux. I am currently learning Golang, Flutter, and Docker."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do we start working together?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Email ojulanam@gmail.com or connect on LinkedIn. We start by clarifying your requirements, then design the data models and API contracts, build the features, and deliver together."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where are you based and how can I contact you?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I am based in Cirebon, West Java, Indonesia. You can reach me by email at ojulanam@gmail.com or on LinkedIn at linkedin.com/in/m-sirojul-anam."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
 
   <body class="font-sans antialiased">
@@ -305,6 +372,7 @@
           <a class="nav-link" href="#process" data-i18n="nav.process"
             >Process</a
           >
+          <a class="nav-link" href="#faq" data-i18n="nav.faq">FAQ</a>
           <a class="nav-link" href="#contact" data-i18n="nav.contact"
             >Contact</a
           >
@@ -422,6 +490,7 @@
             <a class="mobile-link" href="#process" data-i18n="nav.process"
               >Process</a
             >
+            <a class="mobile-link" href="#faq" data-i18n="nav.faq">FAQ</a>
             <a class="mobile-link" href="#contact" data-i18n="nav.contact"
               >Contact</a
             >
@@ -549,7 +618,7 @@
             </dl>
           </div>
 
-          <div class="lg:col-span-5" data-reveal style="--reveal-delay: 120ms">
+          <div class="lg:col-span-5 reveal-delay-120" data-reveal>
             <div id="puzzleWrap" class="puzzle-wrap">
               <div class="puzzle-board">
                 <div class="puzzle-backdrop" aria-hidden="true"></div>
@@ -687,9 +756,8 @@
             </article>
 
             <article
-              class="help-card help-card--yellow"
+              class="help-card help-card--yellow reveal-delay-110"
               data-reveal
-              style="--reveal-delay: 110ms"
             >
               <span class="corner-piece" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -725,9 +793,8 @@
             </article>
 
             <article
-              class="help-card help-card--green"
+              class="help-card help-card--green reveal-delay-220"
               data-reveal
-              style="--reveal-delay: 220ms"
             >
               <span class="corner-piece" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -838,9 +905,8 @@
             </article>
 
             <article
-              class="service-card service-card--yellow"
+              class="service-card service-card--yellow reveal-delay-90"
               data-reveal
-              style="--reveal-delay: 90ms"
             >
               <span class="service-watermark" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -863,9 +929,8 @@
             </article>
 
             <article
-              class="service-card service-card--green"
+              class="service-card service-card--green reveal-delay-180"
               data-reveal
-              style="--reveal-delay: 180ms"
             >
               <span class="service-watermark" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -908,9 +973,8 @@
             </article>
 
             <article
-              class="service-card service-card--blue"
+              class="service-card service-card--blue reveal-delay-90"
               data-reveal
-              style="--reveal-delay: 90ms"
             >
               <span class="service-watermark" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -933,9 +997,8 @@
             </article>
 
             <article
-              class="service-card service-card--green"
+              class="service-card service-card--green reveal-delay-180"
               data-reveal
-              style="--reveal-delay: 180ms"
             >
               <span class="service-watermark" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -1057,9 +1120,8 @@
             </li>
 
             <li
-              class="timeline-item timeline-item--yellow"
+              class="timeline-item timeline-item--yellow reveal-delay-90"
               data-reveal
-              style="--reveal-delay: 90ms"
             >
               <span class="timeline-node" aria-hidden="true">
                 <svg class="timeline-piece" viewBox="0 0 24 24">
@@ -1107,9 +1169,8 @@
             </li>
 
             <li
-              class="timeline-item timeline-item--green"
+              class="timeline-item timeline-item--green reveal-delay-90"
               data-reveal
-              style="--reveal-delay: 90ms"
             >
               <span class="timeline-node" aria-hidden="true">
                 <svg class="timeline-piece" viewBox="0 0 24 24">
@@ -1160,9 +1221,8 @@
             </li>
 
             <li
-              class="timeline-item timeline-item--blue"
+              class="timeline-item timeline-item--blue reveal-delay-90"
               data-reveal
-              style="--reveal-delay: 90ms"
             >
               <span class="timeline-node" aria-hidden="true">
                 <svg class="timeline-piece" viewBox="0 0 24 24">
@@ -1340,9 +1400,8 @@
             </article>
 
             <article
-              class="project-card project-card--yellow"
+              class="project-card project-card--yellow reveal-delay-110"
               data-reveal
-              style="--reveal-delay: 110ms"
             >
               <span class="project-watermark" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -1502,9 +1561,8 @@
             </article>
 
             <article
-              class="project-card project-card--blue"
+              class="project-card project-card--blue reveal-delay-110"
               data-reveal
-              style="--reveal-delay: 110ms"
             >
               <span class="project-watermark" aria-hidden="true">
                 <svg class="icon icon--fill" viewBox="0 0 24 24">
@@ -1664,9 +1722,8 @@
             </article>
 
             <article
-              class="skill-card"
+              class="skill-card reveal-delay-80"
               data-reveal
-              style="--reveal-delay: 80ms"
             >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-yellow">
@@ -1690,9 +1747,8 @@
             </article>
 
             <article
-              class="skill-card"
+              class="skill-card reveal-delay-160"
               data-reveal
-              style="--reveal-delay: 160ms"
             >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-green">
@@ -1741,9 +1797,8 @@
             </article>
 
             <article
-              class="skill-card"
+              class="skill-card reveal-delay-80"
               data-reveal
-              style="--reveal-delay: 80ms"
             >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-yellow">
@@ -1772,9 +1827,8 @@
             </article>
 
             <article
-              class="skill-card"
+              class="skill-card reveal-delay-160"
               data-reveal
-              style="--reveal-delay: 160ms"
             >
               <div class="flex items-center gap-3">
                 <span class="icon-tile icon-tile--sm tone-green">
@@ -1899,9 +1953,8 @@
             </li>
 
             <li
-              class="process-card process-card--yellow"
+              class="process-card process-card--yellow reveal-delay-90"
               data-reveal
-              style="--reveal-delay: 90ms"
             >
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
@@ -1928,9 +1981,8 @@
             </li>
 
             <li
-              class="process-card process-card--green"
+              class="process-card process-card--green reveal-delay-180"
               data-reveal
-              style="--reveal-delay: 180ms"
             >
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
@@ -1957,9 +2009,8 @@
             </li>
 
             <li
-              class="process-card process-card--blue"
+              class="process-card process-card--blue reveal-delay-270"
               data-reveal
-              style="--reveal-delay: 270ms"
             >
               <div class="flex items-center justify-between gap-3">
                 <span class="process-badge" aria-hidden="true">
@@ -1984,6 +2035,99 @@
               </p>
             </li>
           </ol>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section id="faq" class="section-page" aria-labelledby="faq-title">
+        <div
+          class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        >
+          <div class="section-divider" aria-hidden="true">
+            <span class="section-divider__line"></span>
+            <span class="section-divider__pieces">
+              <svg
+                class="section-divider__piece section-divider__piece--a"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--b"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+              <svg
+                class="section-divider__piece section-divider__piece--c"
+                viewBox="0 0 24 24"
+              >
+                <use href="#icon-puzzle"></use>
+              </svg>
+            </span>
+            <span class="section-divider__line"></span>
+          </div>
+
+          <div class="section-head" data-reveal>
+            <p class="eyebrow eyebrow--blue" data-i18n="faq.eyebrow">FAQ</p>
+            <h2 id="faq-title" class="section-title">
+              <span data-i18n="faq.title1">Common questions,</span>
+              <span class="highlight-accent" data-i18n="faq.title2"
+                >clear answers.</span
+              >
+            </h2>
+            <p class="section-sub" data-i18n="faq.sub">
+              Quick answers about services, tech stack, process, and how to get
+              in touch.
+            </p>
+          </div>
+
+          <div class="faq-list mx-auto mt-12" data-reveal>
+            <details class="faq-item">
+              <summary class="faq-question" data-i18n="faq.q1">
+                What services do you offer?
+              </summary>
+              <p class="faq-answer" data-i18n="faq.a1">
+                Backend and REST API development, frontend development,
+                database and data modeling, third-party and notification
+                integrations, deployment and maintenance, and bug triage and
+                stabilization.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question" data-i18n="faq.q2">
+                What technologies do you work with?
+              </summary>
+              <p class="faq-answer" data-i18n="faq.a2">
+                NestJS, ExpressJS, Node.js, Laravel, Vue 3, Angular,
+                TypeScript, PostgreSQL, MySQL, and Linux. I am currently
+                learning Golang, Flutter, and Docker.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question" data-i18n="faq.q3">
+                How do we start working together?
+              </summary>
+              <p class="faq-answer" data-i18n="faq.a3">
+                Email ojulanam@gmail.com or connect on LinkedIn. We start by
+                clarifying your requirements, then design the data models and
+                API contracts, build the features, and deliver together.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question" data-i18n="faq.q4">
+                Where are you based and how can I contact you?
+              </summary>
+              <p class="faq-answer" data-i18n="faq.a4">
+                I am based in Cirebon, West Java, Indonesia. You can reach me
+                by email at ojulanam@gmail.com or on LinkedIn at
+                linkedin.com/in/m-sirojul-anam.
+              </p>
+            </details>
+          </div>
         </div>
       </section>
 
@@ -2092,9 +2236,8 @@
             </div>
 
             <div
-              class="lg:col-span-6"
+              class="lg:col-span-6 reveal-delay-120"
               data-reveal
-              style="--reveal-delay: 120ms"
             >
               <ul class="flex flex-col gap-3">
                 <li>

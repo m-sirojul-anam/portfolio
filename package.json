@@ -1,0 +1,12 @@
+{
+  "name": "sirojul-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of M Sirojul Anam — static site. Tailwind CSS is precompiled into css/tailwind.css.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

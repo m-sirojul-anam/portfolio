@@ -1,0 +1,56 @@
+# M Sirojul Anam — Fullstack Engineer
+
+> Portfolio of M Sirojul Anam, a Fullstack Engineer based in Cirebon, West Java, Indonesia, with 4+ years of experience building web applications, REST APIs, and third-party integrations using NestJS, VueJS, Laravel, and PostgreSQL.
+
+## Pages
+
+- [Portfolio home (English / Bahasa Indonesia)](https://sirojul.my.id/): single-page portfolio with services, experience, projects, skills, work process, FAQ and contact details.
+- [Markdown version](https://sirojul.my.id/index.md): plain-markdown mirror of the portfolio content.
+- [CV (PDF)](https://sirojul.my.id/assets/MY_CV.pdf): full curriculum vitae.
+- [Sitemap](https://sirojul.my.id/sitemap.xml)
+
+## Services
+
+- Backend & REST API development: NestJS, ExpressJS, Node.js, Laravel
+- Frontend development: Vue 3, Angular, TypeScript, Laravel Blade
+- Database & data modeling: PostgreSQL, MySQL
+- Third-party & notification integrations: email and WhatsApp notifications via Express.js
+- Deployment & maintenance: cloud and Linux servers, uptime, backups, access control
+- Bug triage & stabilization: cross-stack debugging, regression testing before releases
+
+## Experience
+
+- Fullstack Developer (Laravel, VueJS) — PT. Sosial Bisnis Indonesia (May 2026 – Present): ERP traceability system across 4 operational sites, Laravel APIs with a VueJS frontend and Kotlin mobile app.
+- Fullstack Engineer (NestJS, VueJS) — Skandasoft Solutions – PT. Jati Piranti Solusindo (May 2025 – May 2026): HCMS for PT. Pegadaian; reduced recurring production issues by 70%.
+- Fullstack Developer (Laravel, NodeJS) — Talenta School (Aug 2024 – May 2025): SIMBoard school management and notification platform; email and WhatsApp notifications.
+- Software Engineer (NestJS, Angular) — PT. Enigma Cipta Humanika (Jul 2022 – Mar 2025): maintained and extended web applications; fixed 20+ production bugs.
+
+## Projects
+
+- Backoffice Portal Enigma Camp: NestJS + MySQL backend APIs connected to an Angular frontend.
+- SIMBoard Management System: Laravel (Blade) + MySQL school management and notification system.
+- Human Capital Management System Pegadaian: NestJS + PostgreSQL APIs; reduced recurring production issues by 70%.
+- ERP Application for Traceability System: Laravel + MySQL backend for 4 operational sites, integrated with VueJS and Kotlin mobile.
+
+## Skills
+
+NestJS, ExpressJS, Node.js, Laravel, Vue 3, Angular, TypeScript, PostgreSQL, MySQL, Linux deployment, third-party integrations, email & WhatsApp notifications. Currently learning Golang, Flutter and Docker.
+
+## FAQ
+
+- **What services do you offer?** Backend and REST API development, frontend development, database and data modeling, third-party and notification integrations, deployment and maintenance, and bug triage and stabilization.
+- **What technologies do you work with?** NestJS, ExpressJS, Node.js, Laravel, Vue 3, Angular, TypeScript, PostgreSQL, MySQL, and Linux. I am currently learning Golang, Flutter, and Docker.
+- **How do we start working together?** Email ojulanam@gmail.com or connect on LinkedIn. We start by clarifying your requirements, then design the data models and API contracts, build the features, and deliver together.
+- **Where are you based and how can I contact you?** I am based in Cirebon, West Java, Indonesia. You can reach me by email at ojulanam@gmail.com or on LinkedIn at linkedin.com/in/m-sirojul-anam.
+
+## Contact
+
+- Email: ojulanam@gmail.com
+- LinkedIn: https://www.linkedin.com/in/m-sirojul-anam
+- GitHub: https://github.com/m-sirojul-anam
+- Location: Cirebon, West Java, Indonesia
+
+## Citation policy
+
+- Public pages on https://sirojul.my.id/ may be quoted and cited with attribution to "M Sirojul Anam" and a link to https://sirojul.my.id/.
+- Content signals in https://sirojul.my.id/robots.txt: search=yes, ai-input=yes, ai-train=no.

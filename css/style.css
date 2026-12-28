@@ -1788,6 +1788,91 @@ body {
   font-size: 0.91rem;
 }
 
+/* ---------- FAQ ---------- */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 46rem;
+}
+
+.faq-item {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  background: #fff;
+  box-shadow: 0 14px 34px -24px rgba(15, 23, 42, 0.22);
+  padding: 0 1.15rem;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.05rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--color-navy);
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "";
+  flex: none;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-right: 0.25rem;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-question::after {
+  transform: rotate(-135deg);
+}
+
+.faq-answer {
+  margin: 0;
+  padding: 0 0 1.15rem;
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: rgba(15, 23, 42, 0.75);
+}
+
+@media (min-width: 640px) {
+  .faq-item {
+    padding: 0 1.4rem;
+  }
+  .faq-question {
+    font-size: 1.04rem;
+  }
+  .faq-answer {
+    font-size: 0.97rem;
+  }
+}
+
+html.dark .faq-item {
+  background: #13203a;
+  border-color: rgba(248, 250, 252, 0.1);
+  box-shadow: 0 14px 34px -24px rgba(0, 0, 0, 0.6);
+}
+
+html.dark .faq-question {
+  color: #f8fafc;
+}
+
+html.dark .faq-answer {
+  color: rgba(248, 250, 252, 0.76);
+}
+
 /* ---------- Contact ---------- */
 
 .contact-section {
@@ -2382,6 +2467,45 @@ html.dark .process-step {
 }
 
 /* ---------- Scroll reveal ---------- */
+
+.reveal-delay-80 {
+  --reveal-delay: 80ms;
+}
+
+.reveal-delay-90 {
+  --reveal-delay: 90ms;
+}
+
+.reveal-delay-110 {
+  --reveal-delay: 110ms;
+}
+
+.reveal-delay-120 {
+  --reveal-delay: 120ms;
+}
+
+.reveal-delay-160 {
+  --reveal-delay: 160ms;
+}
+
+.reveal-delay-180 {
+  --reveal-delay: 180ms;
+}
+
+.reveal-delay-220 {
+  --reveal-delay: 220ms;
+}
+
+.reveal-delay-270 {
+  --reveal-delay: 270ms;
+}
+
+/* With JavaScript disabled the reveal animation never runs, so keep content
+   visible (replaces the former inline <noscript><style> block). */
+html:not(.js) [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}
 
 html.js [data-reveal] {
   opacity: 0;

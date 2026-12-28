@@ -1,4 +1,21 @@
+# M Sirojul Anam — Portfolio (https://sirojul.my.id/)
+# Public pages may be searched, quoted and used as AI input; no AI training.
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
 User-agent: *
+Allow: /
+
+# Explicitly welcome AI search / answer engines
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://sirojul.my.id/sitemap.xml
